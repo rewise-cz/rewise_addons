@@ -1,0 +1,57 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rewise_mrp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 12:00+0000\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: rewise_mrp
+#: model:ir.model.fields,field_description:rewise_mrp.field_mrp_production__is_manual_date
+msgid "Set Date Manually"
+msgstr "Указать дату вручную"
+
+#. module: rewise_mrp
+#: model:ir.model.fields,help:rewise_mrp.field_mrp_production__is_manual_date
+msgid ""
+"If enabled, the manufacturing order and all its related documents are "
+"posted with the Actual Production Date instead of the current date."
+msgstr ""
+"Если включено, заявка на производство и все связанные документы "
+"проводятся фактической датой производства вместо текущей даты."
+
+#. module: rewise_mrp
+#: model:ir.model.fields,field_description:rewise_mrp.field_mrp_production__actual_production_date
+msgid "Actual Production Date"
+msgstr "Фактическая дата производства"
+
+#. module: rewise_mrp
+#: model:ir.model.fields,help:rewise_mrp.field_mrp_production__actual_production_date
+msgid ""
+"Date used to post the manufacturing order, its stock moves, valuation "
+"and journal entries when Set Date Manually is enabled."
+msgstr ""
+"Дата, которой проводятся заявка на производство, складские движения, "
+"оценка и бухгалтерские проводки, если включена опция «Указать дату вручную»."
+
+#. module: rewise_mrp
+#: code:addons/rewise_mrp/models/mrp_production.py:0
+#, python-format
+msgid "Please set the Actual Production Date before finishing %s."
+msgstr "Укажите фактическую дату производства перед завершением %s."
+
+#. module: rewise_mrp
+#: code:addons/rewise_mrp/models/mrp_production.py:0
+#, python-format
+msgid "Posted with the manual production date: %s"
+msgstr "Проведено фактической датой производства: %s"
