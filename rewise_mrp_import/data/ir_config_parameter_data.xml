@@ -4,4 +4,8 @@
         <field name="key">rewise_mrp_import.retention_days</field>
         <field name="value">20</field>
     </record>
+    <record id="param_sync_mode" model="ir.config_parameter">
+        <field name="key">rewise_mrp_import.sync_mode</field>
+        <field name="value">0</field>
+    </record>
 </odoo>

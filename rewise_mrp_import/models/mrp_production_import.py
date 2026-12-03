@@ -8,6 +8,7 @@ _logger = logging.getLogger(__name__)
 
 BATCH_SIZE = 100
 RETENTION_DAYS_PARAM = "rewise_mrp_import.retention_days"
+SYNC_MODE_PARAM = "rewise_mrp_import.sync_mode"
 DEFAULT_RETENTION_DAYS = 20
 GC_BATCH_LIMIT = 1000
 
@@ -252,14 +253,46 @@ class MrpProductionImport(models.Model):
     # Background processing (queue_job)
     # ------------------------------------------------------------------
 
+    @api.model
+    def _is_sync_mode(self) -> bool:
+        """
+        Method: Check whether imports must run synchronously.
+
+        Controlled by the system parameter "rewise_mrp_import.sync_mode":
+        any of 1/true/yes/on disables queue_job and processes the batches
+        directly in the current request. Used as a fallback on platforms
+        where the job runner is unavailable.
+        """
+        value = self.env["ir.config_parameter"].sudo().get_param(
+            SYNC_MODE_PARAM, default=""
+        )
+        return str(value).lower() in ("1", "true", "yes", "on")
+
     def _enqueue_pending_lines(self) -> None:
         """
         Method: Enqueue pending lines as queue_job batches of BATCH_SIZE lines.
+
+        When the system parameter "rewise_mrp_import.sync_mode" is enabled
+        the batches are executed synchronously instead, committing after
+        each batch.
         """
         self.ensure_one()
         pending_ids = self.line_ids.filtered(
             lambda line_id: line_id.state == "pending"
         ).ids
+        if self._is_sync_mode():
+            _logger.info(
+                "Import %s: running %s lines synchronously "
+                "(system parameter %s is set).",
+                self.name, len(pending_ids), SYNC_MODE_PARAM,
+            )
+            for offset in range(0, len(pending_ids), BATCH_SIZE):
+                batch_ids = pending_ids[offset:offset + BATCH_SIZE]
+                self._process_batch(batch_ids)
+                self.env.cr.commit()
+            if not pending_ids:
+                self._finalize()
+            return
         for offset in range(0, len(pending_ids), BATCH_SIZE):
             batch_ids = pending_ids[offset:offset + BATCH_SIZE]
             self.with_delay(
