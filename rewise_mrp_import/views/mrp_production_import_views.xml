@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- ===================== Import (header) ===================== -->
+    <record id="mrp_production_import_list_view" model="ir.ui.view">
+        <field name="name">mrp.production.import.list.view</field>
+        <field name="model">mrp.production.import</field>
+        <field name="arch" type="xml">
+            <list string="Production Imports"
+                  decoration-success="state == 'done' and error_count == 0"
+                  decoration-warning="state == 'done' and error_count &gt; 0"
+                  decoration-info="state == 'progress'">
+                <field name="name"/>
+                <field name="year"/>
+                <field name="month"/>
+                <field name="line_count"/>
+                <field name="done_count"/>
+                <field name="error_count"/>
+                <field name="skipped_count"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-info="state == 'progress'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="mrp_production_import_form_view" model="ir.ui.view">
+        <field name="name">mrp.production.import.form.view</field>
+        <field name="model">mrp.production.import</field>
+        <field name="arch" type="xml">
+            <form string="Production Import">
+                <header>
+                    <button name="action_upload"
+                            type="object"
+                            string="Upload"
+                            class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="draft,progress,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_lines"
+                                type="object"
+                                class="oe_stat_button"
+                                icon="fa-list"
+                                invisible="line_count == 0">
+                            <field name="line_count" widget="statinfo" string="Import Lines"/>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group name="file" string="File">
+                            <field name="year" readonly="state != 'draft'"/>
+                            <field name="month" readonly="state != 'draft'"/>
+                            <field name="filename" invisible="1"/>
+                            <field name="file" filename="filename"
+                                   readonly="state != 'draft'"/>
+                        </group>
+                        <group name="result" string="Processing Result">
+                            <field name="date_start"/>
+                            <field name="date_end"/>
+                            <field name="done_count"/>
+                            <field name="error_count"/>
+                            <field name="skipped_count"/>
+                            <field name="progress" widget="progressbar"/>
+                        </group>
+                    </group>
+                    <field name="company_id" invisible="1"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="mrp_production_import_search_view" model="ir.ui.view">
+        <field name="name">mrp.production.import.search.view</field>
+        <field name="model">mrp.production.import</field>
+        <field name="arch" type="xml">
+            <search string="Production Imports">
+                <field name="name"/>
+                <filter string="Draft" name="filter_draft"
+                        domain="[('state', '=', 'draft')]"/>
+                <filter string="In Progress" name="filter_progress"
+                        domain="[('state', '=', 'progress')]"/>
+                <filter string="Done" name="filter_done"
+                        domain="[('state', '=', 'done')]"/>
+                <group>
+                    <filter string="Status" name="group_by_state"
+                            domain="[]" context="{'group_by': 'state'}"/>
+                    <filter string="Year" name="group_by_year"
+                            domain="[]" context="{'group_by': 'year'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- ===================== Import lines ===================== -->
+    <record id="mrp_production_import_line_list_view" model="ir.ui.view">
+        <field name="name">mrp.production.import.line.list.view</field>
+        <field name="model">mrp.production.import.line</field>
+        <field name="arch" type="xml">
+            <list string="Import Lines"
+                  decoration-danger="state == 'error'"
+                  decoration-muted="state == 'skipped'"
+                  decoration-success="state == 'done'">
+                <field name="date"/>
+                <field name="sheet_name"/>
+                <field name="default_code"/>
+                <field name="product_id"/>
+                <field name="qty"/>
+                <field name="workcenter_id"/>
+                <field name="production_id"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-danger="state == 'error'"
+                       decoration-muted="state == 'skipped'"/>
+                <field name="error_text"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="mrp_production_import_line_form_view" model="ir.ui.view">
+        <field name="name">mrp.production.import.line.form.view</field>
+        <field name="model">mrp.production.import.line</field>
+        <field name="arch" type="xml">
+            <form string="Import Line">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <field name="state" widget="badge"
+                               decoration-success="state == 'done'"
+                               decoration-danger="state == 'error'"
+                               decoration-muted="state == 'skipped'"/>
+                    </div>
+                    <group>
+                        <group name="source" string="Source">
+                            <field name="import_id"/>
+                            <field name="sheet_name"/>
+                            <field name="date"/>
+                            <field name="default_code"/>
+                            <field name="qty"/>
+                        </group>
+                        <group name="result" string="Result">
+                            <field name="product_id"/>
+                            <field name="workcenter_id"/>
+                            <field name="production_id"/>
+                        </group>
+                    </group>
+                    <group name="error" string="Error"
+                           invisible="state not in ['error', 'skipped']">
+                        <field name="error_text" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="mrp_production_import_line_search_view" model="ir.ui.view">
+        <field name="name">mrp.production.import.line.search.view</field>
+        <field name="model">mrp.production.import.line</field>
+        <field name="arch" type="xml">
+            <search string="Import Lines">
+                <field name="default_code"/>
+                <field name="product_id"/>
+                <field name="sheet_name"/>
+                <filter string="Errors" name="filter_errors"
+                        domain="[('state', '=', 'error')]"/>
+                <filter string="Skipped" name="filter_skipped"
+                        domain="[('state', '=', 'skipped')]"/>
+                <filter string="Done" name="filter_done"
+                        domain="[('state', '=', 'done')]"/>
+                <group>
+                    <filter string="Status" name="group_by_state"
+                            domain="[]" context="{'group_by': 'state'}"/>
+                    <filter string="Date" name="group_by_date"
+                            domain="[]" context="{'group_by': 'date'}"/>
+                    <filter string="Sheet" name="group_by_sheet"
+                            domain="[]" context="{'group_by': 'sheet_name'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- ===================== Actions ===================== -->
+    <record id="mrp_production_import_action" model="ir.actions.act_window">
+        <field name="name">Production Order Import</field>
+        <field name="res_model">mrp.production.import</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <menuitem id="menu_mrp_production_import"
+              name="Production Order Import"
+              parent="mrp.menu_mrp_configuration"
+              action="mrp_production_import_action"
+              sequence="30"/>
+</odoo>

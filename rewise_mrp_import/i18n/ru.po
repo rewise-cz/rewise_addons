@@ -1,0 +1,544 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rewise_mrp_import
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 00:00+0000\n"
+"PO-Revision-Date: 2026-12-03 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. module: rewise_mrp_import
+#: model:ir.model,name:rewise_mrp_import.model_mrp_production_import
+msgid "Manufacturing Order Excel Import"
+msgstr "Импорт производственных заявок из Excel"
+
+#. module: rewise_mrp_import
+#: model:ir.model,name:rewise_mrp_import.model_mrp_production_import_line
+msgid "Manufacturing Order Excel Import Line"
+msgstr "Строка импорта производственных заявок"
+
+#. module: rewise_mrp_import
+#: model:ir.model,name:rewise_mrp_import.model_mrp_production_import_parser
+msgid "Production Log Excel Parser"
+msgstr "Парсер файла формы учёта"
+
+# --- mrp.production extension ---
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production__production_workcenter_id
+msgid "Production Work Center"
+msgstr "Рабочий центр"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,help:rewise_mrp_import.field_mrp_production__production_workcenter_id
+msgid ""
+"Production site (shop) where the order is manufactured. Filled "
+"automatically by the Excel import. Kept separate from the core "
+"workcenter_id field, which is a search-only helper in Odoo 19."
+msgstr ""
+"Участок, на котором производится заявка. Заполняется автоматически "
+"при импорте из Excel."
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_search_view_rewise_import
+msgid "Production Work Center"
+msgstr "Рабочий центр"
+
+# --- import header fields ---
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__name
+msgid "Reference"
+msgstr "Номер"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__year
+msgid "Year"
+msgstr "Год"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__month
+msgid "Month"
+msgstr "Месяц"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__01
+msgid "January"
+msgstr "Январь"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__02
+msgid "February"
+msgstr "Февраль"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__03
+msgid "March"
+msgstr "Март"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__04
+msgid "April"
+msgstr "Апрель"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__05
+msgid "May"
+msgstr "Май"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__06
+msgid "June"
+msgstr "Июнь"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__07
+msgid "July"
+msgstr "Июль"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__08
+msgid "August"
+msgstr "Август"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__09
+msgid "September"
+msgstr "Сентябрь"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__10
+msgid "October"
+msgstr "Октябрь"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__11
+msgid "November"
+msgstr "Ноябрь"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__month__12
+msgid "December"
+msgstr "Декабрь"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__file
+msgid "Excel File"
+msgstr "Файл Excel"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__filename
+msgid "Filename"
+msgstr "Имя файла"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__state
+msgid "Status"
+msgstr "Статус"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__state__draft
+msgid "Draft"
+msgstr "Черновик"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__state__progress
+msgid "In Progress"
+msgstr "В процессе"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import__state__done
+msgid "Done"
+msgstr "Завершено"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__company_id
+msgid "Company"
+msgstr "Компания"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__line_ids
+msgid "Import Lines"
+msgstr "Строки импорта"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__line_count
+msgid "Lines"
+msgstr "Строк"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__done_count
+msgid "Done Lines"
+msgstr "Обработано"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__error_count
+msgid "Error Lines"
+msgstr "С ошибками"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__skipped_count
+msgid "Skipped Lines"
+msgstr "Пропущено"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__progress
+msgid "Progress (%)"
+msgstr "Прогресс (%)"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__date_start
+msgid "Processing Started"
+msgstr "Начало обработки"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__date_end
+msgid "Processing Finished"
+msgstr "Окончание обработки"
+
+# --- import code messages ---
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import.py:0
+msgid "The import has already been uploaded."
+msgstr "Файл уже загружен."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import.py:0
+msgid "Attach the Excel file first."
+msgstr "Сначала прикрепите файл Excel."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import.py:0
+msgid "No data rows were found in the file."
+msgstr "В файле не найдено строк с данными."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import.py:0
+msgid "Duplicate in the file"
+msgstr "Дубль в файле"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import.py:0
+msgid "Already imported"
+msgstr "Уже загружено"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import.py:0
+msgid "Import finished: %(total)s lines, %(done)s done, %(errors)s errors, %(skipped)s skipped."
+msgstr "Импорт завершён: всего %(total)s строк, обработано %(done)s, ошибок %(errors)s, пропущено %(skipped)s."
+
+# --- import line fields ---
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__import_id
+msgid "Import"
+msgstr "Импорт"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__sheet_name
+msgid "Sheet"
+msgstr "Лист"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,help:rewise_mrp_import.field_mrp_production_import_line__sheet_name
+msgid "Excel sheet name, corresponds to the production site."
+msgstr "Имя листа Excel, соответствует участку производства."
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__date
+msgid "Date"
+msgstr "Дата"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__default_code
+msgid "Reference"
+msgstr "Артикул"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,help:rewise_mrp_import.field_mrp_production_import_line__default_code
+msgid "Internal reference of the product as written in the file."
+msgstr "Внутренний артикул продукта как в файле."
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__qty
+msgid "Quantity"
+msgstr "Количество"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__product_id
+msgid "Product"
+msgstr "Продукт"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__workcenter_id
+msgid "Work Center"
+msgstr "Рабочий центр"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__production_id
+msgid "Manufacturing Order"
+msgstr "Заявка на производство"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__state
+msgid "Status"
+msgstr "Статус"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import_line__state__pending
+msgid "Pending"
+msgstr "В обработке"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import_line__state__done
+msgid "Done"
+msgstr "Готово"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import_line__state__error
+msgid "Error"
+msgstr "Ошибка"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields.selection,name:rewise_mrp_import.selection__mrp_production_import_line__state__skipped
+msgid "Skipped"
+msgstr "Пропущено"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__error_text
+msgid "Error"
+msgstr "Ошибка"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,help:rewise_mrp_import.field_mrp_production_import_line__error_text
+msgid "Error text, or the skip reason for skipped lines."
+msgstr "Текст ошибки или причина пропуска строки."
+
+# --- import line code messages ---
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import_line.py:0
+msgid "Product with reference %s was not found."
+msgstr "Продукт с артикулом %s не найден."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import_line.py:0
+msgid "Reference %s matches several products."
+msgstr "Артикул %s найден у нескольких продуктов."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import_line.py:0
+msgid "Unknown production site (sheet %s)."
+msgstr "Неизвестный участок (лист %s)."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import_line.py:0
+msgid "No bill of materials for product %s."
+msgstr "Нет спецификации для продукта %s."
+
+# --- parser code messages ---
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import_parser.py:0
+msgid "Invalid quantity"
+msgstr "Некорректное количество"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production_import_parser.py:0
+msgid "The uploaded file could not be read as an Excel (.xlsx) file: %s"
+msgstr "Не удалось прочитать файл как Excel (.xlsx): %s"
+
+# --- views ---
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_form_view
+msgid "Production Import"
+msgstr "Импорт производственных заявок"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_form_view
+msgid "Upload"
+msgstr "Загрузить"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_form_view
+msgid "Import Lines"
+msgstr "Строки импорта"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_form_view
+msgid "File"
+msgstr "Файл"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_form_view
+msgid "Processing Result"
+msgstr "Результат обработки"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_list_view
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+msgid "Production Imports"
+msgstr "Импорты производственных заявок"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+msgid "Draft"
+msgstr "Черновик"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+msgid "In Progress"
+msgstr "В процессе"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+msgid "Done"
+msgstr "Завершено"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+msgid "With Errors"
+msgstr "С ошибками"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Status"
+msgstr "Статус"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_search_view
+msgid "Year"
+msgstr "Год"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_list_view
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Import Lines"
+msgstr "Строки импорта"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Errors"
+msgstr "Ошибки"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Skipped"
+msgstr "Пропущено"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Done"
+msgstr "Готово"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Date"
+msgstr "Дата"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_search_view
+msgid "Sheet"
+msgstr "Лист"
+
+# --- actions and menus ---
+
+#. module: rewise_mrp_import
+#: model:ir.actions.act_window,name:rewise_mrp_import.mrp_production_import_action
+#: model:ir.ui.menu,name:rewise_mrp_import.menu_mrp_production_import
+msgid "Production Order Import"
+msgstr "Импорт производственных заявок"
+
+#. module: rewise_mrp_import
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import__id
+#: model:ir.model.fields,field_description:rewise_mrp_import.field_mrp_production_import_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_form_view
+msgid "Import Line"
+msgstr "Строка импорта"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_form_view
+msgid "Source"
+msgstr "Исходные данные"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_form_view
+msgid "Result"
+msgstr "Результат"
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_import_line_form_view
+msgid "Error"
+msgstr "Ошибка"
+
+# --- mass production action ---
+
+#. module: rewise_mrp_import
+#: model:ir.actions.server,name:rewise_mrp_import.action_mrp_production_mass_produce
+msgid "Confirm and Finish (Mass)"
+msgstr "Провести заявки (массово)"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Mass production failed: %s"
+msgstr "Ошибка массового проведения: %s"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Finished: %s order(s)."
+msgstr "Проведено заявок: %s."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Skipped (already done or cancelled): %s."
+msgstr "Пропущено (уже завершены или отменены): %s."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Errors:"
+msgstr "Ошибки:"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Mass production"
+msgstr "Массовое проведение"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "The order requires manual checks (consumption or backorder warning)."
+msgstr "Заявка требует ручной проверки (предупреждение о расходе или неполном производстве)."

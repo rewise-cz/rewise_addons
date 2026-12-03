@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mrp_production_import_user,mrp.production.import user,model_mrp_production_import,mrp.group_mrp_user,1,1,1,0
+access_mrp_production_import_manager,mrp.production.import manager,model_mrp_production_import,mrp.group_mrp_manager,1,1,1,1
+access_mrp_production_import_line_user,mrp.production.import.line user,model_mrp_production_import_line,mrp.group_mrp_user,1,1,1,0
+access_mrp_production_import_line_manager,mrp.production.import.line manager,model_mrp_production_import_line,mrp.group_mrp_manager,1,1,1,1

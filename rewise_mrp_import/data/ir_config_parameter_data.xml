@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+    <record id="param_retention_days" model="ir.config_parameter">
+        <field name="key">rewise_mrp_import.retention_days</field>
+        <field name="value">20</field>
+    </record>
+</odoo>
