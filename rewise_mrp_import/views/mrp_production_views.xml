@@ -31,7 +31,15 @@
                         name="groupby_production_workcenter"
                         domain="[]"
                         context="{'group_by': 'production_workcenter_id'}"/>
+                <filter string="Actual Production Date (Day)"
+                        name="groupby_actual_date_day"
+                        domain="[]"
+                        context="{'group_by': 'actual_production_date:day'}"/>
             </filter>
         </field>
+    </record>
+
+    <record id="mrp.mrp_production_action" model="ir.actions.act_window">
+        <field name="context">{'search_default_todo': True, 'default_company_id': allowed_company_ids[0], 'search_default_groupby_production_workcenter': True, 'search_default_groupby_actual_date_day': True}</field>
     </record>
 </odoo>

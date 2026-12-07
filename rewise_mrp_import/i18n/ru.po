@@ -542,3 +542,8 @@ msgstr "Массовое проведение"
 #: code:addons/rewise_mrp_import/models/mrp_production.py:0
 msgid "The order requires manual checks (consumption or backorder warning)."
 msgstr "Заявка требует ручной проверки (предупреждение о расходе или неполном производстве)."
+
+#. module: rewise_mrp_import
+#: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_search_view_rewise_import
+msgid "Actual Production Date (Day)"
+msgstr "Фактическая дата (день)"
