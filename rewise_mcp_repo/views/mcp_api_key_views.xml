@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_api_key_list_rewise_repo" model="ir.ui.view">
+            <field name="name">mn.mcp.api_key.list.rewise.repo</field>
+            <field name="model">mn.mcp.api_key</field>
+            <field name="inherit_id" ref="mn_mcp_server.view_api_key_list"/>
+            <field name="arch" type="xml">
+                <field name="perm_unlink" position="after">
+                    <field name="perm_repo" widget="boolean_toggle"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="view_api_key_form_rewise_repo" model="ir.ui.view">
+            <field name="name">mn.mcp.api_key.form.rewise.repo</field>
+            <field name="model">mn.mcp.api_key</field>
+            <field name="inherit_id" ref="mn_mcp_server.view_api_key_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//form//field[@name='perm_unlink']" position="after">
+                    <field name="perm_repo" widget="boolean_toggle"/>
+                </xpath>
+                <page name="connect" position="after">
+                    <page string="Connect to ChatGPT" name="connect_chatgpt">
+                        <separator string="★ ChatGPT web/desktop connector (needs a public HTTPS Odoo)"/>
+                        <p>1. Copy this URL (the key is embedded — ChatGPT's connector dialog has no header field):</p>
+                        <field name="connect_url_key" widget="CopyClipboardChar" readonly="1"
+                               style="font-family:monospace;"/>
+                        <p class="text-muted">2. In ChatGPT → <code>Settings → Connectors → Advanced → MCP</code> (developer mode) → paste the URL → <b>Create</b>. The URL must be reachable from the internet — <code>localhost</code> will not work; set <i>Public MCP URL</i> in MCP&#160;Server → Settings if Odoo sits behind a proxy.</p>
+
+                        <separator string="Codex CLI — ~/.codex/config.toml"/>
+                        <p>For the terminal agent paste this block, then restart Codex:</p>
+                        <field name="chatgpt_config" widget="CopyClipboardText" readonly="1"
+                               style="font-family:monospace;"/>
+                    </page>
+                </page>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_mcp_repo_list" model="ir.ui.view">
+        <field name="name">mn.mcp.repo.list</field>
+        <field name="model">mn.mcp.repo</field>
+        <field name="arch" type="xml">
+            <list decoration-muted="not active">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="url"/>
+                <field name="branch"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_mcp_repo_form" model="ir.ui.view">
+        <field name="name">mn.mcp.repo.form</field>
+        <field name="model">mn.mcp.repo</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" placeholder="rewise_addons"/></h1></div>
+                    <group>
+                        <group string="Repository">
+                            <field name="url" placeholder="https://github.com/owner/repository"/>
+                            <field name="branch" placeholder="empty = default branch"/>
+                            <field name="token" password="True"/>
+                        </group>
+                        <group string="Behaviour">
+                            <field name="sequence"/>
+                            <field name="active" widget="boolean_toggle"/>
+                            <field name="notes" placeholder="custom Odoo addons: rewise_mrp, rewise_mrp_import"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mcp_repo" model="ir.actions.act_window">
+        <field name="name">Repositories</field>
+        <field name="res_model">mn.mcp.repo</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_mcp_repo" name="Repositories"
+              parent="mn_mcp_server.menu_root"
+              action="action_mcp_repo" sequence="15"/>
+</odoo>
