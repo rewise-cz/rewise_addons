@@ -547,3 +547,15 @@ msgstr "Заявка требует ручной проверки (предуп�
 #: model_terms:ir.ui.view,arch_db:rewise_mrp_import.mrp_production_search_view_rewise_import
 msgid "Actual Production Date (Day)"
 msgstr "Фактическая дата (день)"
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Manufacturing order %s was deleted; the row can be imported again."
+msgstr "Заявка на производство %s удалена; строку можно загрузить повторно."
+
+#. module: rewise_mrp_import
+#. odoo-python
+#: code:addons/rewise_mrp_import/models/mrp_production.py:0
+msgid "Manufacturing order %s was cancelled; the row can be imported again."
+msgstr "Заявка на производство %s отменена; строку можно загрузить повторно."

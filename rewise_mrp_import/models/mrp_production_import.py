@@ -230,6 +230,10 @@ class MrpProductionImport(models.Model):
     def _search_existing_keys(self, rows):
         """
         Method: Find keys (reference + date + sheet) already done or in progress.
+
+        Done lines whose manufacturing order was deleted or cancelled do not
+        block a re-import: their production link is gone (or they were reset
+        to error by the mrp.production unlink/cancel hooks).
         """
         self.ensure_one()
         default_codes = list({row["default_code"] for row in rows})
@@ -241,7 +245,9 @@ class MrpProductionImport(models.Model):
             ("date", "in", dates),
             ("sheet_name", "in", sheet_names),
             "|",
+            "&",
             ("state", "=", "done"),
+            ("production_id", "!=", False),
             ("import_id.state", "=", "progress"),
         ])
         return {

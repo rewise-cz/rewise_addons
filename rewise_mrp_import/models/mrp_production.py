@@ -14,6 +14,47 @@ class MrpProduction(models.Model):
              "core workcenter_id field, which is a search-only helper in Odoo 19.",
     )
 
+    def unlink(self):
+        """Release the import lines of the deleted orders.
+
+        A done import line blocks re-importing the same row. Deleting the
+        created draft must unblock it: the line goes to error with a note,
+        so a re-upload imports the row again.
+        """
+        line_model = self.env["mrp.production.import.line"].sudo()
+        for production_id in self:
+            line_id = line_model.search(
+                [("production_id", "=", production_id.id)], limit=1,
+            )
+            if line_id:
+                line_id.write({
+                    "state": "error",
+                    "error_text": _(
+                        "Manufacturing order %s was deleted; "
+                        "the row can be imported again.",
+                        production_id.name,
+                    ),
+                })
+        return super().unlink()
+
+    def action_cancel(self):
+        """Release the import lines of the cancelled orders."""
+        line_model = self.env["mrp.production.import.line"].sudo()
+        for production_id in self:
+            line_id = line_model.search(
+                [("production_id", "=", production_id.id)], limit=1,
+            )
+            if line_id and line_id.state == "done":
+                line_id.write({
+                    "state": "error",
+                    "error_text": _(
+                        "Manufacturing order %s was cancelled; "
+                        "the row can be imported again.",
+                        production_id.name,
+                    ),
+                })
+        return super().action_cancel()
+
     def action_mass_produce(self):
         """Confirm and finish the selected orders.
 
