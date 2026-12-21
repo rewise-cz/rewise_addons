@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_rewise_management_sales"
+              name="Management Accounting"
+              parent="account.menu_finance_reports"
+              action="action_rewise_management_sales"
+              groups="account.group_account_readonly"
+              sequence="90"/>
+
+    <delete model="ir.ui.menu" id="menu_rewise_management_fixed_costs"/>
+</odoo>
