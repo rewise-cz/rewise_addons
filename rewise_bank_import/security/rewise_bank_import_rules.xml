@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="bank_import_rule_company_rule" model="ir.rule">
+        <field name="name">Bank Import Rules: Active Companies</field>
+        <field name="model_id" ref="model_bank_import_rule"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('account.group_account_readonly'))]"/>
+    </record>
+    <record id="bank_import_file_log_company_rule" model="ir.rule">
+        <field name="name">Bank Import Logs: Active Companies</field>
+        <field name="model_id" ref="model_bank_import_file_log"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('account.group_account_readonly'))]"/>
+    </record>
+</odoo>

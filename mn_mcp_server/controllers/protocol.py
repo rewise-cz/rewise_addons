@@ -180,7 +180,12 @@ def discover(version):
     clients use it as a backwards-compatibility probe.
     """
     return {
-        "protocolVersions": list(SUPPORTED_REVISIONS),
-        "serverInfo": server_info(version),
+        "resultType": "complete",
+        "supportedVersions": list(SUPPORTED_REVISIONS),
         "capabilities": capabilities(LATEST_REVISION),
+        "_meta": {
+            META_SERVER_INFO: server_info(version),
+        },
+        "ttlMs": LIST_TTL_MS,
+        "cacheScope": "private",
     }

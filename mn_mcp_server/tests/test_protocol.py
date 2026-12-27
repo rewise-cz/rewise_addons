@@ -99,10 +99,16 @@ class TestMcpProtocol(HttpCase):
     # ==================================================================
     def test_discover_is_unauthenticated(self):
         """A client must be able to pick a revision before it has credentials."""
-        body = self._call("server/discover", token=False)
+        body = self._call("server/discover", revision="2026-07-28", token=False)
         result = body["result"]
-        self.assertEqual(result["protocolVersions"], list(P.SUPPORTED_REVISIONS))
-        self.assertIn("serverInfo", result)
+        self.assertEqual(result["resultType"], "complete")
+        self.assertEqual(result["supportedVersions"], list(P.SUPPORTED_REVISIONS))
+        self.assertEqual(result["capabilities"], P.capabilities(P.LATEST_REVISION))
+        self.assertIn(P.META_SERVER_INFO, result["_meta"])
+        self.assertEqual(result["ttlMs"], P.LIST_TTL_MS)
+        self.assertEqual(result["cacheScope"], "private")
+        self.assertNotIn("protocolVersions", result)
+        self.assertNotIn("serverInfo", result)
 
     def test_stateless_call_without_initialize(self):
         """2026-07-28 has no handshake: tools/list must work on its own."""

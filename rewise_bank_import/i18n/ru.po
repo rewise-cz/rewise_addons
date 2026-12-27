@@ -1,0 +1,585 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * rewise_bank_import
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Language: ru\n"
+
+#. module: rewise_bank_import
+#: model:ir.model,name:rewise_bank_import.model_bank_import_rule
+msgid "Bank Statement Import Rule"
+msgstr "Правило импорта банковских выписок"
+
+#. module: rewise_bank_import
+#: model:ir.model,name:rewise_bank_import.model_bank_import_file_log
+msgid "Bank Statement Imported File Log"
+msgstr "Журнал импортированных банковских файлов"
+
+#. module: rewise_bank_import
+#: model:ir.model,name:rewise_bank_import.model_bank_manual_import_wizard
+msgid "Manual Bank Statement Import"
+msgstr "Ручной импорт банковской выписки"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__account_journal__bank_import_parser_template__auto
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__parser_template__auto
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_manual_import_wizard__parser_template__auto
+msgid "Auto Detect"
+msgstr "Определять автоматически"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__account_journal__bank_import_parser_template__unicredit_rs_pdf
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__parser_template__unicredit_rs_pdf
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_manual_import_wizard__parser_template__unicredit_rs_pdf
+msgid "UniCredit Serbia (PDF)"
+msgstr "UniCredit Сербия (PDF)"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__account_journal__bank_import_parser_template__raiffeisen_cz_csv
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__parser_template__raiffeisen_cz_csv
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_manual_import_wizard__parser_template__raiffeisen_cz_csv
+msgid "Raiffeisen Czech Republic (CSV)"
+msgstr "Raiffeisen Чехия (CSV)"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_account_journal__bank_import_parser_template
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__parser_template
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_manual_import_wizard__parser_template
+msgid "Parser Template"
+msgstr "Шаблон разбора"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,help:rewise_bank_import.field_account_journal__bank_import_parser_template
+msgid "Parser used by the custom bank statement upload button."
+msgstr "Парсер, используемый кнопкой загрузки банковской выписки."
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__name
+msgid "Name"
+msgstr "Название"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__company_id
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__company_id
+msgid "Company"
+msgstr "Компания"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__sharepoint_connection_id
+msgid "SharePoint Connection"
+msgstr "Подключение SharePoint"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__document_type
+msgid "Document Type"
+msgstr "Тип документа"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__document_type__bank_statement
+msgid "Bank Statement"
+msgstr "Банковская выписка"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__root_folder
+msgid "Root Folder"
+msgstr "Корневая папка"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__month_folder_format
+msgid "Month Folder Format"
+msgstr "Формат папки месяца"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__month_folder_format__russian_month
+msgid "Russian Month and Year"
+msgstr "Месяц на русском и год"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__month_folder_format__numeric_month
+msgid "MM.YYYY"
+msgstr "ММ.ГГГГ"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_rule__month_folder_format__custom
+msgid "Custom Format"
+msgstr "Произвольный формат"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__custom_month_format
+msgid "Custom Month Format"
+msgstr "Произвольный формат месяца"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,help:rewise_bank_import.field_bank_import_rule__custom_month_format
+msgid "Available placeholders: {month}, {month_number}, {year}."
+msgstr "Доступные переменные: {month}, {month_number}, {year}."
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__subfolder
+msgid "Statements Subfolder"
+msgstr "Подпапка выписок"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__filename_filter
+msgid "Filename Filter"
+msgstr "Фильтр имени файла"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,help:rewise_bank_import.field_bank_import_rule__filename_filter
+msgid "Optional shell-style pattern, for example *.csv."
+msgstr "Необязательная маска имени файла, например *.csv."
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__journal_id
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__journal_id
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_manual_import_wizard__journal_id
+msgid "Bank Journal"
+msgstr "Банковский журнал"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__is_daily_enabled
+msgid "Include in Daily Import"
+msgstr "Включить в ежедневный импорт"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__months_back
+msgid "Previous Months to Scan"
+msgstr "Количество предыдущих месяцев"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,help:rewise_bank_import.field_bank_import_rule__months_back
+msgid "Zero scans only the current month; one scans the current and previous months."
+msgstr "0 — только текущий месяц; 1 — текущий и предыдущий месяцы."
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__specific_month
+msgid "Specific Month for Manual Run"
+msgstr "Конкретный месяц для ручного запуска"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,help:rewise_bank_import.field_bank_import_rule__specific_month
+msgid "If set, only this month is processed by Collect Now. The schedule ignores it."
+msgstr "Если указан, кнопка «Собрать сейчас» обрабатывает только этот месяц. Планировщик игнорирует это поле."
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__example_path
+msgid "Example Path"
+msgstr "Пример пути"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__file_log_ids
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "Imported Files"
+msgstr "Импортированные файлы"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__last_run
+msgid "Last Run"
+msgstr "Последний запуск"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_rule__last_result
+msgid "Last Result"
+msgstr "Результат последнего запуска"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "Test Path"
+msgstr "Проверить путь"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "Collect Now"
+msgstr "Собрать сейчас"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "Archived"
+msgstr "В архиве"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "General"
+msgstr "Общее"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "Schedule"
+msgstr "Расписание"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_form
+msgid "SharePoint Path"
+msgstr "Путь SharePoint"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_rule_view_search
+msgid "Daily Import"
+msgstr "Ежедневный импорт"
+
+#. module: rewise_bank_import
+#: model:ir.actions.act_window,name:rewise_bank_import.action_bank_import_rule
+msgid "Bank Import Rules"
+msgstr "Правила импорта банков"
+
+#. module: rewise_bank_import
+#: model:ir.ui.menu,name:rewise_bank_import.menu_bank_import_rule
+msgid "SharePoint Import Rules"
+msgstr "Правила импорта SharePoint"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__file_name
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_manual_import_wizard__file_name
+msgid "File Name"
+msgstr "Имя файла"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__file_path
+msgid "File Path"
+msgstr "Путь к файлу"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__sharepoint_file_id
+msgid "SharePoint File ID"
+msgstr "Идентификатор файла SharePoint"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__sharepoint_etag
+msgid "SharePoint Version (eTag)"
+msgstr "Версия SharePoint (eTag)"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__content_hash
+msgid "Manual File SHA-256"
+msgstr "SHA-256 файла ручной загрузки"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__rule_id
+msgid "Import Rule"
+msgstr "Правило импорта"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__processed_at
+msgid "Processed At"
+msgstr "Дата обработки"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__status
+msgid "Status"
+msgstr "Статус"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_file_log__status__loaded
+msgid "Loaded"
+msgstr "Загружен"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_file_log__status__skipped
+msgid "Skipped"
+msgstr "Пропущен"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_file_log__status__error
+msgid "Error"
+msgstr "Ошибка"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__source
+msgid "Source"
+msgstr "Источник"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_file_log__source__automatic
+msgid "SharePoint"
+msgstr "SharePoint"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields.selection,name:rewise_bank_import.selection__bank_import_file_log__source__manual
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_search
+msgid "Manual Upload"
+msgstr "Ручная загрузка"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__message
+msgid "Message"
+msgstr "Сообщение"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__statement_id
+msgid "Created Statement"
+msgstr "Созданная выписка"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_import_file_log__is_retry_possible
+msgid "Retry Possible"
+msgstr "Можно повторить"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_form
+msgid "Retry"
+msgstr "Повторить"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_form
+msgid "File"
+msgstr "Файл"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_form
+msgid "Import"
+msgstr "Импорт"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_form
+msgid "Result"
+msgstr "Результат"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_search
+msgid "Errors"
+msgstr "Ошибки"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_import_file_log_view_search
+msgid "Manual Uploads"
+msgstr "Ручные загрузки"
+
+#. module: rewise_bank_import
+#: model:ir.actions.act_window,name:rewise_bank_import.action_bank_import_file_log
+#: model:ir.ui.menu,name:rewise_bank_import.menu_bank_import_file_log
+msgid "Imported Bank Files"
+msgstr "Импортированные банковские файлы"
+
+#. module: rewise_bank_import
+#: model:ir.model.fields,field_description:rewise_bank_import.field_bank_manual_import_wizard__upload_file
+msgid "Statement File"
+msgstr "Файл выписки"
+
+#. module: rewise_bank_import
+#: model:ir.actions.act_window,name:rewise_bank_import.action_bank_manual_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_manual_import_wizard_view_form
+#: code:addons/rewise_bank_import/models/account_journal.py:0
+msgid "Upload Bank Statement"
+msgstr "Загрузить банковскую выписку"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_manual_import_wizard_view_form
+msgid "Import"
+msgstr "Импортировать"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.bank_manual_import_wizard_view_form
+msgid "Cancel"
+msgstr "Отмена"
+
+#. module: rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.account_journal_dashboard_rewise_bank_import
+#: model_terms:ir.ui.view,arch_db:rewise_bank_import.account_journal_form_rewise_bank_import
+msgid "Upload Statement"
+msgstr "Загрузить выписку"
+
+#. module: rewise_bank_import
+#: model:ir.cron,name:rewise_bank_import.ir_cron_bank_import_daily
+msgid "SharePoint: Daily Bank Statement Import"
+msgstr "SharePoint: ежедневный импорт банковских выписок"
+
+#. module: rewise_bank_import
+#: model:ir.rule,name:rewise_bank_import.bank_import_rule_company_rule
+msgid "Bank Import Rules: Active Companies"
+msgstr "Правила импорта банков: активные компании"
+
+#. module: rewise_bank_import
+#: model:ir.rule,name:rewise_bank_import.bank_import_file_log_company_rule
+msgid "Bank Import Logs: Active Companies"
+msgstr "Журнал импорта банков: активные компании"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "Select a supported bank statement parser."
+msgstr "Выберите поддерживаемый парсер банковской выписки."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The file format was not recognized."
+msgstr "Формат файла не распознан."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The Python package 'pdfplumber' is required to parse UniCredit PDF files."
+msgstr "Для разбора PDF UniCredit необходим пакет Python «pdfplumber»."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The UniCredit PDF could not be read: %s"
+msgstr "Не удалось прочитать PDF UniCredit: %s"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "UniCredit statement number, date, IBAN, currency or balances were not found."
+msgstr "В выписке UniCredit не найдены номер, дата, IBAN, валюта или сальдо."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "No transactions were found in the UniCredit statement."
+msgstr "В выписке UniCredit не найдено операций."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The UniCredit transaction total %s does not match the balance change %s."
+msgstr "Сумма операций UniCredit %s не соответствует изменению сальдо %s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The amount of UniCredit transaction %s was not found."
+msgstr "Не найдена сумма операции UniCredit %s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "Raiffeisen CSV columns are missing: %s"
+msgstr "В CSV Raiffeisen отсутствуют колонки: %s"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The Raiffeisen CSV file contains no transactions."
+msgstr "CSV-файл Raiffeisen не содержит операций."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "One Raiffeisen CSV file must contain exactly one currency."
+msgstr "Один CSV-файл Raiffeisen должен содержать только одну валюту."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "One Raiffeisen CSV file must contain exactly one bank account."
+msgstr "Один CSV-файл Raiffeisen должен содержать только один банковский счёт."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "Invalid date or amount in Raiffeisen CSV row %s."
+msgstr "Некорректная дата или сумма в строке %s CSV Raiffeisen."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "The CSV encoding is not supported. Use UTF-8 with BOM or CP1250."
+msgstr "Кодировка CSV не поддерживается. Используйте UTF-8 с BOM или CP1250."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_statement_parser.py:0
+msgid "Invalid numeric value '%s'."
+msgstr "Некорректное числовое значение «%s»."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "Previous months to scan must be between 0 and 24."
+msgstr "Количество предыдущих месяцев должно быть от 0 до 24."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "The bank journal must belong to the company selected in the rule."
+msgstr "Банковский журнал должен принадлежать компании, выбранной в правиле."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "The custom month folder format is invalid: %s"
+msgstr "Некорректный произвольный формат папки месяца: %s"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "Folder Check Failed"
+msgstr "Ошибка проверки папки"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "Folder found. Files: %s."
+msgstr "Папка найдена. Файлов: %s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "First file: %s."
+msgstr "Первый файл: %s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "Folder Found"
+msgstr "Папка найдена"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "Loaded: %(loaded)s. Skipped: %(skipped)s. Errors: %(errors)s."
+msgstr "Загружено: %(loaded)s. Пропущено: %(skipped)s. Ошибок: %(errors)s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+msgid "Import Finished"
+msgstr "Импорт завершён"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "All transactions were already imported."
+msgstr "Все операции уже были импортированы."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "Created statement %s."
+msgstr "Создана выписка %s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_rule.py:0
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "Ignored duplicate or zero transactions: %s."
+msgstr "Пропущено повторных или нулевых операций: %s."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_file_log.py:0
+msgid "This file cannot be retried from its log entry."
+msgstr "Этот файл нельзя повторно обработать из записи журнала."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_file_log.py:0
+msgid "Retry Failed"
+msgstr "Повторная обработка не удалась"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_file_log.py:0
+msgid "The file still could not be imported. Check the latest log entry."
+msgstr "Файл снова не удалось импортировать. Проверьте последнюю запись журнала."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/models/bank_import_file_log.py:0
+msgid "File Processed"
+msgstr "Файл обработан"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "The same manual file was already imported."
+msgstr "Этот файл уже был загружен вручную."
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "Duplicate File"
+msgstr "Повторный файл"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "Import Failed"
+msgstr "Ошибка импорта"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "Nothing Imported"
+msgstr "Ничего не импортировано"
+
+#. module: rewise_bank_import
+#: code:addons/rewise_bank_import/wizard/bank_manual_import_wizard.py:0
+msgid "Manual upload"
+msgstr "Ручная загрузка"
