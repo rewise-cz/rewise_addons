@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bank_import_rule_manager,bank.import.rule.manager,model_bank_import_rule,account.group_account_manager,1,1,1,1
+access_bank_import_rule_readonly,bank.import.rule.readonly,model_bank_import_rule,account.group_account_readonly,1,0,0,0
+access_bank_import_file_log_manager,bank.import.file.log.manager,model_bank_import_file_log,account.group_account_manager,1,1,1,1
+access_bank_import_file_log_readonly,bank.import.file.log.readonly,model_bank_import_file_log,account.group_account_readonly,1,0,0,0
+access_bank_manual_import_wizard,bank.manual.import.wizard,model_bank_manual_import_wizard,account.group_account_basic,1,1,1,0
+access_sharepoint_connection_account_manager,sharepoint.connection.account.manager,sharepoint_connector.model_sharepoint_connection,account.group_account_manager,1,0,0,0

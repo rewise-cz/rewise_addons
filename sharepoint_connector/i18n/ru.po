@@ -1,0 +1,145 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * sharepoint_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Language: ru\n"
+
+#. module: sharepoint_connector
+#: model:ir.model,name:sharepoint_connector.model_sharepoint_connection
+msgid "SharePoint Connection"
+msgstr "Подключение SharePoint"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__name
+msgid "Name"
+msgstr "Название"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__tenant_id
+msgid "Tenant ID"
+msgstr "Идентификатор клиента (Tenant ID)"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__client_id
+msgid "Client ID"
+msgstr "Идентификатор приложения (Client ID)"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__client_secret
+msgid "Client Secret"
+msgstr "Секрет приложения"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__site_url
+msgid "Site URL"
+msgstr "Адрес сайта"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__document_library
+msgid "Document Library"
+msgstr "Библиотека документов"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__connection_status
+msgid "Status"
+msgstr "Состояние"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__last_check
+msgid "Last Check"
+msgstr "Последняя проверка"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields,field_description:sharepoint_connector.field_sharepoint_connection__last_error
+msgid "Last Error"
+msgstr "Последняя ошибка"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields.selection,name:sharepoint_connector.selection__sharepoint_connection__connection_status__unchecked
+msgid "Not Checked"
+msgstr "Не проверено"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields.selection,name:sharepoint_connector.selection__sharepoint_connection__connection_status__connected
+msgid "Connected"
+msgstr "Подключено"
+
+#. module: sharepoint_connector
+#: model:ir.model.fields.selection,name:sharepoint_connector.selection__sharepoint_connection__connection_status__error
+msgid "Error"
+msgstr "Ошибка"
+
+#. module: sharepoint_connector
+#: model_terms:ir.ui.view,arch_db:sharepoint_connector.sharepoint_connection_view_form
+msgid "Test Connection"
+msgstr "Проверить подключение"
+
+#. module: sharepoint_connector
+#: model_terms:ir.ui.view,arch_db:sharepoint_connector.sharepoint_connection_view_form
+msgid "Azure Application"
+msgstr "Приложение Azure"
+
+#. module: sharepoint_connector
+#: model_terms:ir.ui.view,arch_db:sharepoint_connector.sharepoint_connection_view_form
+msgid "SharePoint"
+msgstr "SharePoint"
+
+#. module: sharepoint_connector
+#: model_terms:ir.ui.view,arch_db:sharepoint_connector.sharepoint_connection_view_form
+msgid "Connection Result"
+msgstr "Результат подключения"
+
+#. module: sharepoint_connector
+#: model:ir.actions.act_window,name:sharepoint_connector.action_sharepoint_connection
+#: model:ir.ui.menu,name:sharepoint_connector.menu_sharepoint_connection
+msgid "SharePoint Connections"
+msgstr "Подключения SharePoint"
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "Microsoft did not return an access token."
+msgstr "Microsoft не вернул токен доступа."
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "SharePoint request failed: %s"
+msgstr "Ошибка запроса к SharePoint: %s"
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "Microsoft Graph returned HTTP %s: %s"
+msgstr "Microsoft Graph вернул HTTP %s: %s"
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "Enter a full HTTPS SharePoint site URL, including the site path."
+msgstr "Укажите полный HTTPS-адрес сайта SharePoint, включая путь к сайту."
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "Document library '%s' was not found on the SharePoint site."
+msgstr "Библиотека документов «%s» не найдена на сайте SharePoint."
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "Connection Failed"
+msgstr "Ошибка подключения"
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "Connected"
+msgstr "Подключено"
+
+#. module: sharepoint_connector
+#: code:addons/sharepoint_connector/models/sharepoint_connection.py:0
+msgid "The site and document library '%s' are available."
+msgstr "Сайт и библиотека документов «%s» доступны."

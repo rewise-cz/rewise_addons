@@ -1,0 +1,2592 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mn_mcp_server
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"POT-Create-Date: 2026-12-04 00:00+0000\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Language: ru\n"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "'%(value)s' is not a valid %(type)s for '%(name)s'."
+msgstr "'%(value)s' — некорректное значение типа %(type)s для '%(name)s'."
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "'%s' is not a usable parameter name."
+msgstr "'%s' — неподходящее имя параметра."
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "1. Copy this URL:"
+msgstr "1. Скопируйте этот URL:"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__protocol_version__2024-11-05
+msgid "2024-11-05 (legacy)"
+msgstr "2024-11-05 (устаревшая)"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__protocol_version__2026-07-28
+msgid "2026-07-28 (current)"
+msgstr "2026-07-28 (текущая)"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "<span style=\"color:#94A3B8;font-size:13px;\">Revoked</span>"
+msgstr "<span style=\"color:#94A3B8;font-size:13px;\">Отозван</span>"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_semantic.py:0
+msgid "A %s needs a field to aggregate."
+msgstr "Для %s нужно поле агрегации."
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_semantic.py:0
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "A domain must be a list."
+msgstr "Домен должен быть списком."
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_semantic.py:0
+msgid "A time window needs the date field it applies to."
+msgstr "Для временного окна нужно поле даты, к которому оно применяется."
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "ACTIVE KEYS"
+msgstr "АКТИВНЫЕ КЛЮЧИ"
+
+#. module: mn_mcp_server
+#: model:ir.ui.menu,name:mn_mcp_server.menu_keys
+msgid "API Keys"
+msgstr "API-ключи"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "AVG LATENCY"
+msgstr "СР. ЗАДЕРЖКА"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__access_hash
+msgid "Access Hash"
+msgstr "Хэш доступа"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__key_user_id
+msgid "Acting as"
+msgstr "Действует как"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_needaction
+msgid "Action Needed"
+msgstr "Требуется действие"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__active
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__active
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__active
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__active
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__active
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__active
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__active
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_api_key__state__active
+msgid "Active"
+msgstr "Активный"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_oauth_client_list
+msgid "Active tokens"
+msgstr "Активные токены"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__aggregate
+msgid "Aggregate"
+msgstr "Агрегат"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool__kind__group
+msgid "Aggregate / count by"
+msgstr "Агрегация / группировка"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__aggregates
+msgid "Aggregates"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Allow"
+msgstr "Разрешить"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__allow_all_models
+msgid "Allow all models"
+msgstr "Разрешить все модели"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__allowed_methods
+msgid "Allowed exec methods"
+msgstr "Разрешённые методы execute"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__allowed_models
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Allowed models"
+msgstr "Разрешённые модели"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "Also called"
+msgstr "Также называется"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Alternative — Claude Desktop config file (works even over http)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__api_key_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__api_key_id
+msgid "Api Key"
+msgstr "API-ключ"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_oauth_client_form
+msgid "Application name"
+msgstr "Название приложения"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__args_hash
+msgid "Args hash"
+msgstr "Хэш аргументов"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Arguments"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__arguments_json
+msgid "Arguments (JSON list)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__arguments
+msgid "Arguments (JSON)"
+msgstr "Аргументы (JSON)"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_playground.py:0
+msgid "Arguments are not valid JSON: %s"
+msgstr "Аргументы не являются валидным JSON: %s"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_playground.py:0
+msgid "Arguments must be a JSON object."
+msgstr "Аргументы должны быть JSON-объектом."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_confirm_enabled
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Ask before destructive actions"
+msgstr "Спрашивать перед деструктивными действиями"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_attachment_count
+msgid "Attachment Count"
+msgstr "Количество вложений"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__audience
+msgid "Audience"
+msgstr "Аудитория"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_audit
+#: model:ir.ui.menu,name:mn_mcp_server.menu_audit
+msgid "Audit Log"
+msgstr "Журнал аудита"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_audit_retention_days
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Audit retention (days)"
+msgstr "Хранение журнала аудита (дней)"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_audit__status__auth_fail
+msgid "Authentication failed"
+msgstr "Ошибка аутентификации"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Authorise application"
+msgstr "Авторизовать приложение"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__aggregate__avg
+msgid "Average"
+msgstr "Среднее"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Break it down by"
+msgstr "Разбить по"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_choice__kind__builtin
+msgid "Built-in"
+msgstr "Встроенный"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_glossary
+#: model:ir.ui.menu,name:mn_mcp_server.menu_glossary
+msgid "Business Glossary"
+msgstr "Бизнес-глоссарий"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_metric
+#: model:ir.ui.menu,name:mn_mcp_server.menu_metrics
+msgid "Business Metrics"
+msgstr "Бизнес-метрики"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "CALLS TODAY"
+msgstr "ВЫЗОВОВ СЕГОДНЯ"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "CALLS · LAST 24 HOURS"
+msgstr "ВЫЗОВЫ · ПОСЛЕДНИЕ 24 ЧАСА"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Call"
+msgstr "Вызов"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__call_count
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__call_count
+msgid "Call Count"
+msgstr "Количество вызовов"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__tools/call
+msgid "Call a tool"
+msgstr "Вызвать инструмент"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_list
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_list
+msgid "Calls"
+msgstr "Вызовы"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_oauth_token__api_key_id
+msgid "Carries the scoping for this token."
+msgstr "Несёт ограничения доступа для этого токена."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__category
+msgid "Category"
+msgstr "Категория"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__caveats
+msgid "Caveats"
+msgstr "Предостережения"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__client_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__client_id_ref
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__client_id_ref
+msgid "Client"
+msgstr "Клиент"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_oauth_client__source__cimd
+msgid "Client ID Metadata Document"
+msgstr "Документ метаданных Client ID"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__client_secret_hash
+msgid "Client Secret Hash"
+msgstr "Хэш секрета клиента"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__claude_config
+msgid "Client config"
+msgstr "Конфиг клиента"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_oauth_client_form
+msgid "Client metadata document"
+msgstr "Документ метаданных клиента"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__code_challenge
+msgid "Code Challenge"
+msgstr "Code challenge"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__code_hash
+msgid "Code Hash"
+msgstr "Хэш кода"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__ip_allowlist
+msgid "Comma-separated CIDR/IPs. Empty = any. e.g. '10.0.0.0/24, 1.2.3.4'."
+msgstr "CIDR/IP через запятую. Пусто = любые. Например: '10.0.0.0/24, 1.2.3.4'."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_webhook__event_types
+msgid "Comma-separated audit statuses to fire on."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool__groupby
+msgid "Comma-separated fields to group by."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__allowed_models
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_playground__key_models
+msgid "Comma-separated list of models this key can touch. * = all."
+msgstr "Список моделей через запятую, доступных ключу. * = все."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool__aggregates
+msgid "Comma-separated, Odoo syntax: amount_total:sum, id:count"
+msgstr "Через запятую, синтаксис Odoo: amount_total:sum, id:count"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_res_config_settings__mcp_self_models
+msgid "Comma-separated. '*' means everything that user can already see."
+msgstr "Через запятую. '*' = всё, что пользователь и так может видеть."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_glossary__synonyms
+msgid "Comma-separated. Other things people call this."
+msgstr "Через запятую. Другие названия этого термина."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__company_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__company_id
+msgid "Company"
+msgstr "Компания"
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_res_config_settings
+msgid "Config Settings"
+msgstr "Настройки конфигурации"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_confirm_execute
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Confirm arbitrary method calls"
+msgstr "Подтверждать вызовы методов моделей"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_confirm_create_over
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Confirm bulk create over N records"
+msgstr "Подтверждать массовое создание свыше N записей"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_confirm_write_over
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Confirm updates over N records"
+msgstr "Подтверждать обновление свыше N записей"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__status__confirm
+msgid "Confirmation required"
+msgstr "Требуется подтверждение"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Connect to Claude"
+msgstr "Подключить к Claude"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__connect_url_key
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Connector URL"
+msgstr "URL коннектора"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Copy this now — it is shown once"
+msgstr "Скопируйте сейчас — показывается один раз"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "Could not build the domain: %s"
+msgstr "Не удалось собрать домен: %s"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__aggregate__count
+msgid "Count of records"
+msgstr "Количество записей"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Create"
+msgstr "Создать"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__create_date
+msgid "Create Date"
+msgstr "Дата создания"
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,title:mn_mcp_server.prompt_create_lead
+msgid "Create a CRM lead"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Create and update records you can edit"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_dashboard__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__create_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__create_uid
+msgid "Created by"
+msgstr "Создано:"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_dashboard__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__create_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__create_date
+msgid "Created on"
+msgstr "Дата создания:"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_choice__kind__custom
+msgid "Custom"
+msgstr "Пользовательский"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_tool
+#: model:ir.ui.menu,name:mn_mcp_server.menu_custom_tools
+msgid "Custom Tools"
+msgstr "Пользовательские инструменты"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__daily_quota
+msgid "Daily Quota"
+msgstr "Дневная квота"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Daily limit"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Daily quota"
+msgstr "Дневная квота"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_param__param_type__date
+msgid "Date"
+msgstr "Дата"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__date_field
+msgid "Date Field"
+msgstr "Поле даты"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_param__param_type__number
+msgid "Decimal"
+msgstr "Десятичное"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__default_period
+msgid "Default Period"
+msgstr "Период по умолчанию"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__default_value
+msgid "Default Value"
+msgstr "Значение по умолчанию"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_default_model_ids
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Default allowed models"
+msgstr "Модели, разрешённые по умолчанию"
+
+#. module: mn_mcp_server
+#: model_terms:ir.actions.act_window,help:mn_mcp_server.action_mcp_metric
+msgid "Define the numbers once"
+msgstr "Определите цифры один раз"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__definition
+msgid "Definition"
+msgstr "Определение"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Delete"
+msgstr "Удалить"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Delete records you can delete"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Deny"
+msgstr "Отклонить"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__description
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__description
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__description
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__description
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__description
+msgid "Description"
+msgstr "Описание"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__server/discover
+msgid "Discover (unauthenticated)"
+msgstr "Discover (без аутентификации)"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_dashboard__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_engine__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__display_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__domain
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__domain
+msgid "Domain"
+msgstr "Домен"
+
+#. module: mn_mcp_server
+#: model:ir.model.constraint,message:mn_mcp_server.constraint_mn_mcp_tool_choice_name_uniq
+msgid "Duplicate tool name."
+msgstr "Дублирующееся имя инструмента."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_oauth_client__source__dcr
+msgid "Dynamic Registration (deprecated)"
+msgstr "Динамическая регистрация (устарела)"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "ERRORS"
+msgstr "ОШИБКИ"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_enabled
+msgid "Enable MCP endpoint"
+msgstr "Включить эндпоинт MCP"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Endpoint"
+msgstr "Эндпоинт"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_audit__status__error
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__status__error
+msgid "Error"
+msgstr "Ошибка"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__error_msg
+msgid "Error Msg"
+msgstr "Текст ошибки"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__event_types
+msgid "Event Types"
+msgstr "Типы событий"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Everything you can see"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__example_domain
+msgid "Example Domain"
+msgstr "Пример домена"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__example_questions
+msgid "Example Questions"
+msgstr "Примеры вопросов"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "Example domain"
+msgstr "Пример домена"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__expires_at
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__expires_at
+msgid "Expires At"
+msgstr "Истекает"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__expiry_date
+msgid "Expiry Date"
+msgstr "Дата истечения"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "Explain it the way you would to a new analyst on their first day."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_tool_choice
+#: model:ir.ui.menu,name:mn_mcp_server.menu_exposed_tools
+msgid "Exposed Tools"
+msgstr "Доступные инструменты"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__field_name
+msgid "Field Name"
+msgstr "Имя поля"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__field_names
+msgid "Fields returned"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_form
+msgid "Fields that matter"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool__kind__query
+msgid "Find records"
+msgstr "Поиск записей"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__fire_count
+msgid "Fire Count"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_follower_ids
+msgid "Followers"
+msgstr "Подписчики"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Подписчики"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_audit__status__forbidden
+msgid "Forbidden — out of scope"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__prompts/get
+msgid "Get a prompt"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_list
+msgid "Glossary"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "Glossary term"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__grant_id
+msgid "Grant"
+msgstr "Разрешить"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__groupby
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__groupby
+msgid "Groupby"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Guard rails"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_res_config_settings__mcp_max_records
+msgid "Hard cap on records returned by search / read."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool__limit
+msgid "Hard cap on rows returned."
+msgstr "Жёсткий лимит возвращаемых строк."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__has_message
+msgid "Has Message"
+msgstr "Есть сообщение"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_metric__title
+msgid "Human label: 'Monthly Recurring Revenue'."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__name
+msgid "Human-readable label — e.g. 'Claude desktop · Moaz'."
+msgstr "Понятное название — например, 'Kimi · stage'."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_prompt__title
+msgid "Human-readable title shown to the AI client."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_dashboard__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_engine__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__ip_allowlist
+msgid "IP allowlist"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_prompt__name
+msgid "Identifier — exposed as prompts/list 'name'."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Identity"
+msgstr "Идентификация"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Если отмечено, новые сообщения требуют вашего внимания."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__message_has_error
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Если отмечено, некоторые сообщения имеют ошибку доставки."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_webhook__secret
+msgid "If set, sent as X-MCP-Signature header."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__input_schema
+msgid "Input Schema"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__ip
+msgid "Ip"
+msgstr "IP-адрес"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_is_follower
+msgid "Is Follower"
+msgstr "Является подписчиком"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Issue a new key"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Issue key"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "It will act as"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_audit__method
+msgid "JSON-RPC method that was called."
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "KEY"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__key_fields
+msgid "Key Fields"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/controllers/portal.py:0
+msgid "Key revoked. Any client using it will stop working immediately."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_max_keys
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Keys per user"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Keys you may hold"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__kind
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__kind
+msgid "Kind"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "LATENCY"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__last_30
+msgid "Last 30 days"
+msgstr "Последние 30 дней"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__last_365
+msgid "Last 365 days"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__last_7
+msgid "Last 7 days"
+msgstr "Последние 7 дней"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__last_90
+msgid "Last 90 days"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__last_error
+msgid "Last Error"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__last_fired
+msgid "Last Fired"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__last_ip
+msgid "Last Ip"
+msgstr "Последний IP"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__last_seen
+msgid "Last Seen"
+msgstr "Просмотрено"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_dashboard__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__write_uid
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__write_uid
+msgid "Last Updated by"
+msgstr "Последнее обновление:"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_dashboard__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__write_date
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__write_date
+msgid "Last Updated on"
+msgstr "Дата последнего обновления:"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__last_used
+msgid "Last Used"
+msgstr "Последнее использование"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Latency (ms)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__latency_ms
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__latency_ms
+msgid "Latency Ms"
+msgstr "Задержка, мс"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__allow_all_models
+msgid "Let this key reach every model the user can (Odoo ACLs still apply)."
+msgstr "Дать ключу доступ ко всем моделям пользователя (права Odoo продолжают действовать)."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_service
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Let users issue their own keys"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__limit
+msgid "Limit"
+msgstr "Ограничение"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_prompt__arguments_json
+msgid "List of {\"name\": str, \"description\": str, \"required\": bool}"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__prompts/list
+msgid "List prompts"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__resources/templates/list
+msgid "List resource templates"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__resources/list
+msgid "List resources"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__tools/list
+msgid "List tools"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.actions.client,name:mn_mcp_server.action_dashboard
+#: model:ir.ui.menu,name:mn_mcp_server.menu_dashboard
+msgid "Live Monitor"
+msgstr "Мониторинг"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__model_id
+msgid "Lives on model"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "Loading…"
+msgstr "Загрузка…"
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,title:mn_mcp_server.prompt_stock_alerts
+msgid "Low-stock products"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_metric__name
+msgid "Lowercase identifier the AI uses: 'mrr', 'open_pipeline'."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:res.groups,name:mn_mcp_server.group_mcp_manager
+msgid "MCP / Manager"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:res.groups,name:mn_mcp_server.group_mcp_user
+msgid "MCP / User"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_api_key
+msgid "MCP API Keys"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_api_key
+msgid "MCP API key"
+msgstr "API-ключ MCP"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_api_key.py:0
+msgid "MCP API key — copy now"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_glossary
+msgid "MCP Business Glossary"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_metric
+msgid "MCP Business Metric"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_tool
+msgid "MCP Custom Tool"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_tool_param
+msgid "MCP Custom Tool Parameter"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_dashboard
+msgid "MCP Live Monitor"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_model_hint
+msgid "MCP Model Hint"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_oauth_grant
+msgid "MCP OAuth Authorization Code"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_oauth_client
+msgid "MCP OAuth Client"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_oauth_token
+msgid "MCP OAuth Token"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_playground.py:0
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_playground
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "MCP Playground"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_prompt
+msgid "MCP Prompt template"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.ui.menu,name:mn_mcp_server.menu_root
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "MCP Server"
+msgstr "MCP-сервер"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_settings
+msgid "MCP Settings"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__connect_url
+msgid "MCP URL"
+msgstr "URL MCP"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__connect_url_key
+msgid "MCP URL with the key embedded — paste into Claude's custom connector."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_audit
+msgid "MCP audit log"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_engine
+msgid "MCP dispatch engine"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "MCP endpoint enabled"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_webhook
+msgid "MCP security webhook"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model,name:mn_mcp_server.model_mn_mcp_tool_choice
+msgid "MCP tool (picker)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.actions.server,name:mn_mcp_server.cron_audit_cleanup_ir_actions_server
+msgid "MCP: clean old audit log"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "METHOD"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_res_config_settings__mcp_enabled
+msgid "Master switch. When OFF, /mcp returns 503."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_max_records
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Max records per call"
+msgstr "Макс. записей за вызов"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__daily_quota
+msgid "Max requests per day. 0 = unlimited."
+msgstr "Макс. запросов в день. 0 = без ограничений."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__rate_per_minute
+msgid "Max requests per minute. 0 = unlimited."
+msgstr "Макс. запросов в минуту. 0 = без ограничений."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__aggregate__max
+msgid "Maximum"
+msgstr "Максимум"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__measure_field
+msgid "Measure Field"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_has_error
+msgid "Message Delivery error"
+msgstr "Ошибка доставки сообщения"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_ids
+msgid "Messages"
+msgstr "Сообщения"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__metadata_json
+msgid "Metadata Json"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__method
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__method
+msgid "Method"
+msgstr "Метод"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_choice__kind__metric
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Metric"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Metric name"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.constraint,message:mn_mcp_server.constraint_mn_mcp_metric_name_uniq
+msgid "Metric names must be unique."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_list
+msgid "Metrics"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__aggregate__min
+msgid "Minimum"
+msgstr "Минимум"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__model_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__model_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__model_id
+msgid "Model"
+msgstr "Модель"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Model Context Protocol"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_model_hint
+#: model:ir.ui.menu,name:mn_mcp_server.menu_model_hints
+msgid "Model Hints"
+msgstr "Подсказки моделей"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_form
+msgid "Model hint"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_list
+msgid "Model hints"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__allowed_model_ids
+msgid "Models"
+msgstr "Модели"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_models
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Models a self-service key may reach"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Models it may touch"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Models pre-selected when creating a new API key."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Monthly Recurring Revenue"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/controllers/portal.py:0
+msgid "My AI assistant"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "My AI connection keys"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__name
+msgid "Name"
+msgstr "Название"
+
+#. module: mn_mcp_server
+#: model_terms:ir.actions.act_window,help:mn_mcp_server.action_mcp_oauth_client
+msgid "No application has connected yet"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__none
+msgid "No time window"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.actions.act_window,help:mn_mcp_server.action_mcp_tool_choice
+msgid "Nothing mirrored yet"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Nothing yet — ask your administrator"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Число действий"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_has_error_counter
+msgid "Number of errors"
+msgstr "Число ошибок"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Количество сообщений, требующих принятия мер"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Количество недоставленных сообщений"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_oauth_client
+#: model:ir.ui.menu,name:mn_mcp_server.menu_oauth_clients
+msgid "OAuth Clients"
+msgstr "OAuth-клиенты"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_mcp_oauth_token
+#: model:ir.ui.menu,name:mn_mcp_server.menu_oauth_tokens
+msgid "OAuth Tokens"
+msgstr "OAuth-токены"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "ODOO MCP SERVER · LIVE MONITOR"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_audit__status__ok
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__status__ok
+msgid "OK"
+msgstr "OK"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_oauth_client__redirect_uris
+msgid "One per line. A redirect URI must match one of these exactly."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_model_hint__example_questions
+msgid "One per line. Questions this model can answer."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__expiry_date
+msgid "Optional. After this date the key stops working."
+msgstr "Необязательно. После этой даты ключ перестаёт работать."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_glossary__field_name
+msgid "Optional. The field that carries it, if it is one field."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_glossary__model_id
+msgid "Optional. Which model holds this concept."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Or run the bridge directly in a terminal"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__order
+msgid "Order"
+msgstr "Заказ"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_audit__status__over_quota
+msgid "Over daily quota"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,title:mn_mcp_server.prompt_overdue_invoices
+msgid "Overdue customer invoices"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_webhook__url
+msgid "POST target. e.g. Slack incoming-webhook URL."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__param_type
+msgid "Param Type"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__param_ids
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "Parameters"
+msgstr "Параметры"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Paste this into your AI client's \"add a custom connector\" box."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__perm_create
+msgid "Perm Create"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__perm_read
+msgid "Perm Read"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__perm_unlink
+msgid "Perm Unlink"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__perm_write
+msgid "Perm Write"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Permissions"
+msgstr "Разрешения"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Permissions granted"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__tool_id
+msgid "Pick a tool"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_playground.py:0
+msgid "Pick an active API key."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__allowed_model_ids
+msgid "Pick exactly which models this key may access."
+msgstr "Выберите точно, к каким моделям у ключа есть доступ."
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Pick one to fill in the arguments"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "Pick the server action to run."
+msgstr "Выберите серверный экшен для запуска."
+
+#. module: mn_mcp_server
+#: model:ir.actions.server,name:mn_mcp_server.action_mcp_playground
+#: model:ir.ui.menu,name:mn_mcp_server.menu_playground
+msgid "Playground"
+msgstr "Песочница"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/controllers/portal.py:0
+msgid "Please sign in."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.actions.act_window,help:mn_mcp_server.action_mcp_model_hint
+msgid "Point the AI at the right model"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_oauth_client__source__manual
+msgid "Pre-registered"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__template
+msgid "Prompt body"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__prompt_name
+msgid "Prompt name"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_prompt
+#: model:ir.ui.menu,name:mn_mcp_server.menu_prompts
+msgid "Prompts Library"
+msgstr "Библиотека промптов"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__protocol_version
+msgid "Protocol Version"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_public_url
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Public MCP URL"
+msgstr "Публичный URL MCP"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_form
+msgid "Questions this model can answer"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "RECENT EVENTS"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_oauth_grant__resource
+msgid "RFC 8707 audience this code may be exchanged for."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_oauth_token__audience
+msgid "RFC 8707 resource this token is bound to."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__rate_per_minute
+msgid "Rate Per Minute"
+msgstr "Запросов в минуту"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Rate limit (per minute)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Read"
+msgstr "Чтение"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_choice__read_only
+msgid "Read Only"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__method__resources/read
+msgid "Read a resource"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_choice_list
+msgid "Read only"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Read records you can read"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "Real-time AI traffic"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,title:mn_mcp_server.prompt_recent_sales
+msgid "Recent sales orders"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_oauth_client_form
+msgid "Redirect URIs"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__redirect_uri
+msgid "Redirect Uri"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__redirect_uris
+msgid "Redirect Uris"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__refresh_expires_at
+msgid "Refresh Expires At"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__refresh_hash
+msgid "Refresh Hash"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "Refreshed"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_playground__status__refused
+msgid "Refused"
+msgstr "Отказано"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "Requested by"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__required
+msgid "Required"
+msgstr "Обязательное"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__resource
+msgid "Resource"
+msgstr "Ресурс"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__uri
+msgid "Resource URI"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__result
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Result"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,description:mn_mcp_server.prompt_top_customers
+msgid "Returns the top N customers by invoiced revenue MTD."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Reveal token (one-time)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Revoke"
+msgstr "Отозвать"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__revoked
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_api_key__state__revoked
+msgid "Revoked"
+msgstr "Отозван"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool__kind__action
+msgid "Run a server action"
+msgstr "Запустить серверный экшен"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Run as"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__api_key_id
+msgid "Run as key"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Run call"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "SAR"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_audit__args_hash
+msgid "SHA-256 of the request body — for non-repudiation."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__token_hash
+msgid "SHA-256 of the token — what we actually store."
+msgstr "SHA-256 токена — то, что реально хранится."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Ошибка доставки SMS"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "STATUS"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "SUCCESS RATE"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__curl_command
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "Same call as curl"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "Say which field(s) to group by."
+msgstr "Укажите поля для группировки."
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,title:mn_mcp_server.prompt_schedule_followup
+msgid "Schedule a follow-up activity"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__scope
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__scope
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__key_models
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Scope"
+msgstr "Область действия"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__secret
+msgid "Secret"
+msgstr "Секрет"
+
+#. module: mn_mcp_server
+#: model:ir.actions.act_window,name:mn_mcp_server.action_webhook
+#: model:ir.ui.menu,name:mn_mcp_server.menu_webhooks
+msgid "Security Webhooks"
+msgstr "Вебхуки безопасности"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Select models…"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "Select the models this key may access…"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_quota
+msgid "Self-service daily quota"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Self-service keys"
+msgstr "Самостоятельный выпуск ключей"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_rate
+msgid "Self-service rate (per minute)"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_create
+msgid "Self-service: create"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_unlink
+msgid "Self-service: delete"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_read
+msgid "Self-service: read"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_res_config_settings__mcp_self_write
+msgid "Self-service: update"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.ui.menu,name:mn_mcp_server.menu_semantic
+msgid "Semantic Layer"
+msgstr "Семантический слой"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__sequence
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__sequence
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__sequence
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__sequence
+msgid "Sequence"
+msgstr "Последовательность"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__action_id
+msgid "Server action"
+msgstr "Действие сервера"
+
+#. module: mn_mcp_server
+#: model:ir.ui.menu,name:mn_mcp_server.menu_settings
+msgid "Settings"
+msgstr "Настройки"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool_param__description
+msgid "Shown to the AI. Say what a good value looks like."
+msgstr "Показывается AI. Опишите, как выглядит хорошее значение."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__source
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Source"
+msgstr "Источник"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__state
+msgid "State"
+msgstr "Состояние"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__status
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__status
+msgid "Status"
+msgstr "Статус"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__aggregate__sum
+msgid "Sum"
+msgstr "Сумма"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__summary
+msgid "Summary"
+msgstr "Сводка"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__synonyms
+msgid "Synonyms"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "TARGET"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "TOP TOOLS"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__record_ids
+msgid "Target ids"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__model_target
+msgid "Target model"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.actions.act_window,help:mn_mcp_server.action_mcp_tool
+msgid "Teach the AI your business"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__model_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__model_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_model_hint__model_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool__model_name
+msgid "Technical model"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.actions.act_window,help:mn_mcp_server.action_mcp_glossary
+msgid "Tell the AI what your words mean"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_glossary__term
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "Term"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_param__param_type__string
+msgid "Text"
+msgstr "Текст"
+
+#. module: mn_mcp_server
+#: model:ir.model.constraint,message:mn_mcp_server.constraint_mn_mcp_oauth_client_client_id_uniq
+msgid "That client_id already exists."
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_semantic.py:0
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "That domain does not parse: %s"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_semantic.py:0
+msgid "That example domain does not parse: %s"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/controllers/portal.py:0
+msgid "That key is not yours."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.constraint,message:mn_mcp_server.constraint_mn_mcp_glossary_term_uniq
+msgid "That term is already in the glossary."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_metric__description
+msgid "The AI reads this to decide when the metric answers the question."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "The AI sees this as a tool called"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__user_id
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_audit__user_id
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_playground__key_user_id
+msgid "The Odoo user this key impersonates. ACL + record rules apply."
+msgstr "Пользователь Odoo, от имени которого работает ключ. Действуют права и record rules."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_metric__date_field
+msgid "The date field the time window applies to, e.g. invoice_date."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_oauth_client__metadata_json
+msgid "The fetched CIMD document."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_metric__measure_field
+msgid "The numeric field to aggregate. Not needed for a count."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__token
+msgid "The secret Bearer token. Shown ONCE on creation."
+msgstr "Секретный Bearer-токен. Показывается ОДИН раз при создании."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_glossary__term
+msgid "The word your people actually use. 'Churn', 'MRR', 'live job'."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.constraint,message:mn_mcp_server.constraint_mn_mcp_model_hint_model_uniq
+msgid "There is already a hint for that model."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__this_month
+msgid "This month"
+msgstr "Этот месяц"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__this_quarter
+msgid "This quarter"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__this_week
+msgid "This week"
+msgstr "Эта неделя"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "This will allow it to:"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__this_year
+msgid "This year"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Time window"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__title
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_prompt__title
+msgid "Title"
+msgstr "Заголовок"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_metric__default_period__today
+msgid "Today"
+msgstr "Сегодня"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__token
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__token_ids
+msgid "Token"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_client__token_count
+msgid "Token Count"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__token_hash
+msgid "Token Hash"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_api_key.py:0
+msgid "Token has already been shown and cleared. Issue a new key."
+msgstr "Токен уже был показан и очищен. Выпустите новый ключ."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__tool_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_playground__tool_name
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_tool_param__tool_id
+msgid "Tool"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "Tool name"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.constraint,message:mn_mcp_server.constraint_mn_mcp_tool_name_uniq
+msgid "Tool names must be unique."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_choice_list
+msgid "Tools exposed"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:mn.mcp.prompt,title:mn_mcp_server.prompt_top_customers
+msgid "Top customers by revenue this month"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__total_calls
+msgid "Total Calls"
+msgstr "Всего вызовов"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_metric__unit
+msgid "Unit"
+msgstr "Единица"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_tool.py:0
+msgid "Unknown parameter '%s' in the domain."
+msgstr "Неизвестный параметр '%s' в домене."
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "Update"
+msgstr "Обновить"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_webhook__url
+msgid "Url"
+msgstr "URL"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__usage_today
+msgid "Usage Today"
+msgstr "Вызовов сегодня"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_prompt__template
+msgid "Use {placeholders} that match argument names."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_prompt_form
+msgid "Use {placeholders} that match argument names…"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__used
+msgid "Used"
+msgstr "Используемый"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool_param__default_value
+msgid "Used when the AI omits it. 'today' works for a date."
+msgstr "Используется, если AI не передал параметр. 'today' работает для даты."
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__user_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_audit__user_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_grant__user_id
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_oauth_token__user_id
+msgid "User"
+msgstr "Пользователь"
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "WHEN"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__website_message_ids
+msgid "Website Messages"
+msgstr "Веб-сайт сообщения"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_api_key__website_message_ids
+msgid "Website communication history"
+msgstr "История общений с сайта"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "What a key from this page can do"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_form
+msgid "What goes wrong here"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "What is it for? e.g. Claude on my laptop"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool__name
+msgid "What the AI calls. Letters, digits, _ and - only."
+msgstr "Как это вызывает AI. Только буквы, цифры, _ и -."
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_form
+msgid "What this model is for"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_model_hint__summary
+msgid "What this model is for, in your business. Two sentences."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "What this number is, and when it answers the question being asked."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "What to return"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "Where it lives"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "Which records"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "Which records count"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_metric__domain
+msgid "Which records count."
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/models/mcp_playground.py:0
+msgid "Which tool?"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_param__param_type__integer
+msgid "Whole number"
+msgstr "Целое число"
+
+#. module: mn_mcp_server
+#: model:ir.model.fields.selection,name:mn_mcp_server.selection__mn_mcp_tool_param__param_type__boolean
+msgid "Yes / No"
+msgstr "Да / Нет"
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/controllers/portal.py:0
+msgid "You already have %s active keys, which is the limit. Revoke one first."
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-python
+#: code:addons/mn_mcp_server/controllers/portal.py:0
+msgid "You are not allowed to issue MCP keys."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "You have not issued any yet."
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "Your keys"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "[(\"move_type\",\"=\",\"out_invoice\"), (\"invoice_date_due\",\"<\",{as_of})]"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "[(\"move_type\",\"=\",\"out_invoice\"),(\"state\",\"=\",\"posted\")]"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "[(\"stage_id.is_lost\",\"=\",True)]"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_prompt_form
+msgid "[{\"name\":\"...\",\"description\":\"...\",\"required\":true}]"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "amount_total"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "amount_total:sum, id:count"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "attrition, lost customers"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "calls"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "calls ·"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "e.g. Churn"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "e.g. Claude desktop · Moaz"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_tool__order
+msgid "e.g. invoice_date_due asc"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,help:mn_mcp_server.field_mn_mcp_playground__uri
+msgid "e.g. odoo://model/res.partner"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_glossary_form
+msgid "e.g. stage_id"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_oauth_client_form
+msgid "https://claude.ai/api/mcp/auth_callback"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "https://erp.mycompany.com/mcp"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_oauth_client_form
+msgid "https://example.com/mcp-client.json"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "invoice_date"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "invoice_date_due asc"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "last used"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model:ir.model.fields,field_description:mn_mcp_server.field_mn_mcp_api_key__mcp_remote_cmd
+msgid "mcp-remote command"
+msgstr "Команда mcp-remote"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "metric_"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "mrr"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "ms"
+msgstr "мс"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "name, partner_id, amount_total, invoice_date_due"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "never used"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "odoo://model/res.partner"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "odoo_search_read"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "overdue_invoices"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_tool_form
+msgid "partner_id"
+msgstr "partner_id"
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_model_hint_form
+msgid "partner_id, invoice_date, amount_total, payment_state"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_metric_form
+msgid "partner_id, invoice_date:month"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_settings
+msgid "res.partner,sale.order,account.move"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "today ·"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.oauth_consent
+msgid "wants to connect to Odoo"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_mcp_playground_form
+msgid "{\"model\": \"res.partner\", \"limit\": 5}"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "· Create"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "· Delete"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.portal_mcp_keys
+msgid "· Update"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "· auto every 8 s"
+msgstr ""
+
+#. module: mn_mcp_server
+#. odoo-javascript
+#: code:addons/mn_mcp_server/static/src/dashboard/mcp_dashboard.xml:0
+msgid "● OK"
+msgstr ""
+
+#. module: mn_mcp_server
+#: model_terms:ir.ui.view,arch_db:mn_mcp_server.view_api_key_form
+msgid "★ Easiest — Claude / Cursor 'Custom connector' (needs an HTTPS Odoo)"
+msgstr ""
+
+
+#. module: mn_mcp_server
+#: code:odoo/addons/mn_mcp_server/models/mcp_playground.py:0
+#, python-format
+msgid "No active API key found. Create one first under MCP Server → API Keys — the playground runs calls through a key."
+msgstr "Нет активного API-ключа. Сначала создайте его в разделе MCP-сервер → API-ключи — песочница выполняет вызовы через ключ."

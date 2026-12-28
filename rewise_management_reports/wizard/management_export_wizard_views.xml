@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="rewise_management_export_wizard_view_form" model="ir.ui.view">
+        <field name="name">rewise.management.export.wizard.form</field>
+        <field name="model">rewise.management.export.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Management Accounting">
+                <group>
+                    <field name="export_type" widget="radio" options="{'horizontal': true}" colspan="2"/>
+                </group>
+                <group>
+                    <group>
+                        <field name="date_from"/>
+                    </group>
+                    <group>
+                        <field name="date_to"/>
+                    </group>
+                </group>
+                <div class="text-muted">Leave the period empty to export all posted documents.</div>
+                <div class="text-muted">The user's active companies are used. The file is exported as a flat table without grouping.</div>
+                <footer>
+                    <button name="action_export" type="object" class="btn-primary" string="Export to Excel"/>
+                    <button special="cancel" class="btn-secondary" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_rewise_management_sales" model="ir.actions.act_window">
+        <field name="name">Management Accounting</field>
+        <field name="res_model">rewise.management.export.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="rewise_management_export_wizard_view_form"/>
+        <field name="target">new</field>
+    </record>
+
+    <delete model="ir.actions.act_window" id="action_rewise_management_fixed_costs"/>
+</odoo>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="bank_import_file_log_view_list" model="ir.ui.view">
+        <field name="name">bank.import.file.log.list</field>
+        <field name="model">bank.import.file.log</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="status == 'error'" decoration-muted="status == 'skipped'">
+                <field name="processed_at"/>
+                <field name="file_name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="journal_id"/>
+                <field name="source"/>
+                <field name="status" widget="badge"/>
+                <field name="statement_id"/>
+                <field name="message" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="bank_import_file_log_view_form" model="ir.ui.view">
+        <field name="name">bank.import.file.log.form</field>
+        <field name="model">bank.import.file.log</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <header>
+                    <button name="action_retry" type="object" string="Retry" class="btn-primary" invisible="not is_retry_possible"/>
+                    <field name="status" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="file_name"/></h1>
+                    </div>
+                    <group>
+                        <group string="File">
+                            <field name="file_path"/>
+                            <field name="sharepoint_file_id"/>
+                            <field name="sharepoint_etag"/>
+                            <field name="content_hash" invisible="not content_hash"/>
+                        </group>
+                        <group string="Import">
+                            <field name="processed_at"/>
+                            <field name="source"/>
+                            <field name="rule_id"/>
+                            <field name="journal_id"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="statement_id"/>
+                        </group>
+                    </group>
+                    <group string="Result">
+                        <field name="message" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="bank_import_file_log_view_search" model="ir.ui.view">
+        <field name="name">bank.import.file.log.search</field>
+        <field name="model">bank.import.file.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="file_name"/>
+                <field name="file_path"/>
+                <field name="sharepoint_file_id"/>
+                <field name="journal_id"/>
+                <filter name="errors" string="Errors" domain="[('status', '=', 'error')]"/>
+                <filter name="manual" string="Manual Uploads" domain="[('source', '=', 'manual')]"/>
+                <filter name="company" string="Company" domain="[]" context="{'group_by': 'company_id'}" groups="base.group_multi_company"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_bank_import_file_log" model="ir.actions.act_window">
+        <field name="name">Imported Bank Files</field>
+        <field name="res_model">bank.import.file.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

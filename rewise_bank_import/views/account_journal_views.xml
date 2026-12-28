@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="account_journal_form_rewise_bank_import" model="ir.ui.view">
+        <field name="name">account.journal.form.rewise.bank.import</field>
+        <field name="model">account.journal</field>
+        <field name="inherit_id" ref="account.view_account_journal_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='button_box']" position="inside">
+                <button name="action_rewise_manual_import" type="object" class="oe_stat_button" icon="fa-upload" invisible="type != 'bank'">
+                    <div class="o_stat_info">
+                        <span class="o_stat_text">Upload Statement</span>
+                    </div>
+                </button>
+            </xpath>
+            <xpath expr="//group[@name='bank_account_number']/field[@name='bank_statements_source']" position="after">
+                <field name="bank_import_parser_template" invisible="type != 'bank'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="account_journal_dashboard_rewise_bank_import" model="ir.ui.view">
+        <field name="name">account.journal.dashboard.rewise.bank.import</field>
+        <field name="model">account.journal</field>
+        <field name="inherit_id" ref="account.account_journal_dashboard_kanban_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='type']" position="after">
+                <field name="bank_import_parser_template"/>
+            </xpath>
+            <xpath expr="//t[@name='empty_journal_helper']" position="after">
+                <div t-if="journal_type == 'bank'"
+                     name="rewise_bank_upload_button"
+                     class="mt-2">
+                    <button name="action_rewise_manual_import"
+                            type="object"
+                            class="btn btn-secondary btn-sm"
+                            groups="account.group_account_basic">Upload Statement</button>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

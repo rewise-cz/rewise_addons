@@ -1,0 +1,124 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. module: rewise_mcp_repo
+#: model:ir.actions.act_window,name:rewise_mcp_repo.action_mcp_repo
+#: model:ir.ui.menu,name:rewise_mcp_repo.menu_mcp_repo
+msgid "Repositories"
+msgstr "Репозитории"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_repo__name
+msgid "Label"
+msgstr "Название"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_repo__url
+msgid "Repository URL"
+msgstr "URL репозитория"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_repo__branch
+msgid "Branch"
+msgstr "Ветка"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_repo__token
+msgid "Read token"
+msgstr "Токен на чтение"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_repo__notes
+msgid "Notes for the AI"
+msgstr "Заметки для AI"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_res_config_settings__mcp_repo_enabled
+#: model_terms:ir.ui.view,arch_db:rewise_mcp_repo.view_mcp_settings_rewise_repo
+msgid "Repository code access"
+msgstr "Доступ к коду репозиториев"
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_api_key__perm_repo
+msgid "Repo access"
+msgstr "Доступ к репозиториям"
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "'%s' is not a valid GitHub repository URL. Expected https://github.com/owner/repository."
+msgstr "'%s' — неподходящий URL репозитория GitHub. Ожидается https://github.com/owner/repository."
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "Repository '%s' has no read token."
+msgstr "У репозитория '%s' нет токена на чтение."
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "GitHub API error %(code)s on %(path)s: %(body)s"
+msgstr "Ошибка GitHub API %(code)s на %(path)s: %(body)s"
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "GitHub request failed: %s"
+msgstr "Запрос к GitHub не удался: %s"
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "unavailable: %s"
+msgstr "недоступно: %s"
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "'%s' is a directory, not a file."
+msgstr "'%s' — это каталог, а не файл."
+
+#. module: rewise_mcp_repo
+#. odoo-python
+#: code:addons/rewise_mcp_repo/models/mcp_repo.py:0
+msgid "'%s' is not a text file."
+msgstr "'%s' — не текстовый файл."
+
+#. module: rewise_mcp_repo
+#: model:ir.model.fields,field_description:rewise_mcp_repo.field_mn_mcp_api_key__chatgpt_config
+msgid "Client config (ChatGPT)"
+msgstr "Конфиг клиента (ChatGPT)"
+
+#. module: rewise_mcp_repo
+#: model:ir.ui.view,arch_db:rewise_mcp_repo.view_api_key_form_rewise_repo
+msgid "Connect to ChatGPT"
+msgstr "Подключить к ChatGPT"
+
+#. module: rewise_mcp_repo
+#: model:ir.ui.view,arch_db:rewise_mcp_repo.view_api_key_form_rewise_repo
+msgid "★ ChatGPT web/desktop connector (needs a public HTTPS Odoo)"
+msgstr "★ Коннектор ChatGPT (веб/десктоп) — нужна публичная HTTPS-ссылка на Odoo"
+
+#. module: rewise_mcp_repo
+#: model:ir.ui.view,arch_db:rewise_mcp_repo.view_api_key_form_rewise_repo
+msgid "1. Copy this URL (the key is embedded — ChatGPT's connector dialog has no header field):"
+msgstr "1. Скопируйте этот URL (ключ уже встроен — у диалога коннектора ChatGPT нет поля для заголовков):"
+
+#. module: rewise_mcp_repo
+#: model:ir.ui.view,arch_db:rewise_mcp_repo.view_api_key_form_rewise_repo
+msgid "2. In ChatGPT → Settings → Connectors → Advanced → MCP (developer mode) → paste the URL → Create. The URL must be reachable from the internet — localhost will not work; set Public MCP URL in MCP Server → Settings if Odoo sits behind a proxy."
+msgstr "2. В ChatGPT → Настройки → Коннекторы → Расширенные → MCP (режим разработчика) → вставьте URL → Создать. URL должен быть доступен из интернета — localhost не подойдёт; если Odoo за прокси, укажите «Публичный URL MCP» в MCP-сервер → Настройки."
+
+#. module: rewise_mcp_repo
+#: model:ir.ui.view,arch_db:rewise_mcp_repo.view_api_key_form_rewise_repo
+msgid "Codex CLI — ~/.codex/config.toml"
+msgstr "Codex CLI — ~/.codex/config.toml"
+
+#. module: rewise_mcp_repo
+#: model:ir.ui.view,arch_db:rewise_mcp_repo.view_api_key_form_rewise_repo
+msgid "For the terminal agent paste this block, then restart Codex:"
+msgstr "Для терминального агента вставьте этот блок и перезапустите Codex:"

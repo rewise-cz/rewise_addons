@@ -1,0 +1,486 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# * rewise_management_reports
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:00+0000\n"
+"PO-Revision-Date: 2026-12-21 17:00+0000\n"
+"Last-Translator: Rewise\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14) ? 2 : 3);\n"
+
+#. module: rewise_management_reports
+#: model:ir.model,name:rewise_management_reports.model_rewise_management_export_wizard
+msgid "Management Reporting Excel Export"
+msgstr "Выгрузка управленческой отчётности в Excel"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,field_description:rewise_management_reports.field_rewise_management_export_wizard__export_type
+msgid "Export Type"
+msgstr "Тип отчёта"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,field_description:rewise_management_reports.field_rewise_management_export_wizard__date_from
+msgid "Date From"
+msgstr "Дата с"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,field_description:rewise_management_reports.field_rewise_management_export_wizard__date_to
+msgid "Date To"
+msgstr "Дата по"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields.selection,name:rewise_management_reports.selection__rewise_management_export_wizard__export_type__sales
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Sales"
+msgstr "Продажи"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields.selection,name:rewise_management_reports.selection__rewise_management_export_wizard__export_type__fixed_costs
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Fixed Costs"
+msgstr "Затраты"
+
+#. module: rewise_management_reports
+#: model:ir.actions.act_window,name:rewise_management_reports.action_rewise_management_sales
+#: model:ir.ui.menu,name:rewise_management_reports.menu_rewise_management_sales
+#: model_terms:ir.ui.view,arch_db:rewise_management_reports.rewise_management_export_wizard_view_form
+msgid "Management Accounting"
+msgstr "Управленческий учёт"
+
+#. module: rewise_management_reports
+#: model_terms:ir.ui.view,arch_db:rewise_management_reports.rewise_management_export_wizard_view_form
+msgid "Leave the period empty to export all posted documents."
+msgstr "Период можно не заполнять: тогда выгружаются все проведённые документы."
+
+#. module: rewise_management_reports
+#: model_terms:ir.ui.view,arch_db:rewise_management_reports.rewise_management_export_wizard_view_form
+msgid "The user's active companies are used. The file is exported as a flat table without grouping."
+msgstr "Используются активные компании пользователя. Файл формируется плоской таблицей без группировок."
+
+#. module: rewise_management_reports
+#: model_terms:ir.ui.view,arch_db:rewise_management_reports.rewise_management_export_wizard_view_form
+msgid "Export to Excel"
+msgstr "Выгрузить в Excel"
+
+#. module: rewise_management_reports
+#: model_terms:ir.ui.view,arch_db:rewise_management_reports.rewise_management_export_wizard_view_form
+msgid "Cancel"
+msgstr "Отмена"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,field_description:rewise_management_reports.field_res_partner__external_id
+#: model:ir.model.fields,field_description:rewise_management_reports.field_product_template__external_id
+msgid "External ID"
+msgstr "Внешний идентификатор"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,help:rewise_management_reports.field_res_partner__external_id
+msgid "Immutable partner code used for 1C integration and management reporting."
+msgstr "Неизменяемый код контрагента для обмена с 1С и управленческой отчётности."
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,help:rewise_management_reports.field_product_template__external_id
+msgid "Immutable product code used for 1C integration and management reporting."
+msgstr "Неизменяемый код номенклатуры для обмена с 1С и управленческой отчётности."
+
+#. module: rewise_management_reports
+#: model:ir.model.constraint,message:rewise_management_reports.constraint_res_partner_rewise_external_id_unique
+msgid "The partner external ID must be unique."
+msgstr "Внешний идентификатор контрагента должен быть уникальным."
+
+#. module: rewise_management_reports
+#: model:ir.model.constraint,message:rewise_management_reports.constraint_product_template_rewise_external_id_unique
+msgid "The product external ID must be unique."
+msgstr "Внешний идентификатор номенклатуры должен быть уникальным."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/models/res_partner.py:0
+msgid "The partner external ID cannot be changed after it has been set."
+msgstr "Внешний идентификатор контрагента нельзя изменить после заполнения."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/models/product_template.py:0
+msgid "The product external ID cannot be changed after it has been set."
+msgstr "Внешний идентификатор номенклатуры нельзя изменить после заполнения."
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,field_description:rewise_management_reports.field_account_analytic_account__parent_id
+msgid "Parent"
+msgstr "Родитель"
+
+#. module: rewise_management_reports
+#: model:ir.model.fields,help:rewise_management_reports.field_account_analytic_account__parent_id
+msgid "One parent analytic account for the Department 1–Department 6 hierarchy."
+msgstr "Один родительский аналитический счёт для иерархии Подр1–Подр6."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/models/account_analytic_account.py:0
+msgid "The analytic account hierarchy cannot contain cycles."
+msgstr "Иерархия аналитических счетов не должна содержать циклов."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/models/account_move_line.py:0
+msgid "New document"
+msgstr "Новый документ"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/models/account_move_line.py:0
+msgid "%(document)s: expense line \"%(line)s\" must have both a department and a cost item in its analytic distribution."
+msgstr "%(document)s: для строки расхода «%(line)s» укажите одновременно подразделение и статью затрат в аналитическом распределении."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "The start date cannot be later than the end date."
+msgstr "Дата «с» не может быть больше даты «по»."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Select at least one active company."
+msgstr "Выберите хотя бы одну активную компанию."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Actual"
+msgstr "Факт"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Document %(document)s contains several accounts from the same plan in one analytic distribution entry. Use separate distribution entries."
+msgstr "В документе %(document)s в одном элементе аналитического распределения указано несколько счетов одного плана. Разделите их на отдельные доли."
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Depreciation"
+msgstr "Амортизация"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Employee Expense"
+msgstr "Расход сотрудника"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Sales Management Adjustment"
+msgstr "Управленческая корректировка продаж"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Miscellaneous Operation"
+msgstr "Разная операция"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Customer Invoice"
+msgstr "Счёт на продажу"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Credit Note"
+msgstr "Кредит-нота"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Vendor Bill"
+msgstr "Счёт поставщика"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Vendor Credit Note"
+msgstr "Кредит-нота поставщика"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Sales Receipt"
+msgstr "Чек продажи"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Purchase Receipt"
+msgstr "Чек покупки"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Management export of posted documents"
+msgstr "Управленческая выгрузка по проведённым документам"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Grand Total"
+msgstr "Общий итог"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Period"
+msgstr "Период"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Scenario"
+msgstr "Сценарий"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Company"
+msgstr "Организация"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Partner"
+msgstr "Контрагент"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Contract"
+msgstr "Договор"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Product"
+msgstr "Номенклатура"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Nom2"
+msgstr "Ном2"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Nom3"
+msgstr "Ном3"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Nom4"
+msgstr "Ном4"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Nom5"
+msgstr "Ном5"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Sales Quantity"
+msgstr "РеализацияШт"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Revenue"
+msgstr "Выручка"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Cost"
+msgstr "Себес"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Transport"
+msgstr "Транспорт"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Retro Bonus"
+msgstr "РетроБонус"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Listing"
+msgstr "Листинг"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Advertising"
+msgstr "Реклама"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Marketplace Advertising"
+msgstr "РекламаВМП"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Warehouse"
+msgstr "Склад"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Warehouse 2"
+msgstr "Склад2"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Document"
+msgstr "Документ"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Document Type"
+msgstr "ТипДокумента"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Department 1"
+msgstr "Подр1"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Department 2"
+msgstr "Подр2"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Department 3"
+msgstr "Подр3"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Department 4"
+msgstr "Подр4"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Department 5"
+msgstr "Подр5"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Department 6"
+msgstr "Подр6"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Partner Code"
+msgstr "КодКонтрагента"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Article"
+msgstr "Артикул"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Product Code"
+msgstr "КодНоменклатуры"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Profit Item"
+msgstr "СтатьяПрофита"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Cost Item"
+msgstr "СтатьяЗатрат"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Expense Item"
+msgstr "Затрата"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Quantity"
+msgstr "Количество"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Amount"
+msgstr "Сумма"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Comment"
+msgstr "Комментарий"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Company Department"
+msgstr "ПодрОрг"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Line Comments"
+msgstr "КомментарийСтрок"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Project"
+msgstr "Проект"
+
+#. module: rewise_management_reports
+#. odoo-python
+#: code:addons/rewise_management_reports/wizard/management_export_wizard.py:0
+msgid "Account"
+msgstr "Счет"

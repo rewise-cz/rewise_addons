@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sharepoint_connection_view_list" model="ir.ui.view">
+        <field name="name">sharepoint.connection.list</field>
+        <field name="model">sharepoint.connection</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="site_url"/>
+                <field name="document_library"/>
+                <field name="connection_status" widget="badge"/>
+                <field name="last_check"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="sharepoint_connection_view_form" model="ir.ui.view">
+        <field name="name">sharepoint.connection.form</field>
+        <field name="model">sharepoint.connection</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_test_connection" type="object" class="btn-primary" string="Test Connection"/>
+                    <field name="connection_status" widget="statusbar" readonly="1"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="SharePoint Accounting"/></h1>
+                    </div>
+                    <group>
+                        <group string="Azure Application">
+                            <field name="tenant_id" password="1"/>
+                            <field name="client_id" password="1"/>
+                            <field name="client_secret" password="1"/>
+                        </group>
+                        <group string="SharePoint">
+                            <field name="site_url" placeholder="https://company.sharepoint.com/sites/Accounting"/>
+                            <field name="document_library" placeholder="Documents"/>
+                        </group>
+                    </group>
+                    <group string="Connection Result">
+                        <field name="last_check"/>
+                        <field name="last_error" nolabel="1" readonly="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_sharepoint_connection" model="ir.actions.act_window">
+        <field name="name">SharePoint Connections</field>
+        <field name="res_model">sharepoint.connection</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_sharepoint_connection"
+              name="SharePoint Connections"
+              parent="base.menu_administration"
+              action="action_sharepoint_connection"
+              groups="base.group_system"
+              sequence="95"/>
+</odoo>

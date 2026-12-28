@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ir_cron_bank_import_daily" model="ir.cron">
+        <field name="name">SharePoint: Daily Bank Statement Import</field>
+        <field name="model_id" ref="model_bank_import_rule"/>
+        <field name="state">code</field>
+        <field name="code">model._run_scheduled_import()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="active" eval="True"/>
+        <field name="nextcall" eval="(DateTime.now() + timedelta(days=1)).strftime('%Y-%m-%d 01:00:00')"/>
+    </record>
+</odoo>

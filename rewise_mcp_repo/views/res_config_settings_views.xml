@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_mcp_settings_rewise_repo" model="ir.ui.view">
+            <field name="name">res.config.settings.mcp.rewise.repo</field>
+            <field name="model">res.config.settings</field>
+            <field name="inherit_id" ref="mn_mcp_server.view_mcp_settings"/>
+            <field name="arch" type="xml">
+                <xpath expr="//block[@name='mcp_endpoint']" position="after">
+                    <block title="GitHub repositories" name="mcp_repo_block"
+                           help="Read-only code access for the AI agent. Repositories (URL + read token) are configured under MCP Server → Repositories, and each API key needs the Repo access flag.">
+                        <setting id="mcp_repo_on" string="Repository code access"
+                                 help="Adds repo_list, repo_tree, repo_read_file and repo_search to the MCP tools.">
+                            <field name="mcp_repo_enabled"/>
+                        </setting>
+                    </block>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_bank_import_rule"
+              name="SharePoint Import Rules"
+              parent="account.menu_finance_configuration"
+              action="action_bank_import_rule"
+              groups="account.group_account_manager"
+              sequence="85"/>
+    <menuitem id="menu_bank_import_file_log"
+              name="Imported Bank Files"
+              parent="account.menu_finance_entries"
+              action="action_bank_import_file_log"
+              groups="account.group_account_readonly"
+              sequence="85"/>
+</odoo>
