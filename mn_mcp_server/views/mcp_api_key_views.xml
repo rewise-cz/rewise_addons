@@ -45,6 +45,7 @@
                                 <field name="company_id" groups="base.group_multi_company"/>
                                 <field name="expiry_date"/>
                                 <field name="daily_quota"/>
+                                <field name="rate_per_minute"/>
                                 <field name="usage_today" readonly="1"/>
                                 <field name="total_calls" readonly="1"/>
                                 <field name="last_used" readonly="1"/>
